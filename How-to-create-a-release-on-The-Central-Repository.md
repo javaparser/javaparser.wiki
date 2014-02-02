@@ -26,4 +26,4 @@ Maven will checkout the tag you just prepared before. It will build and deploy t
 To release the uploaded artifacts, open your favorite browser and go to https://oss.sonatype.org/. Sign in and close the corresponding repository. If the validation of the uploads is successful you're allowed to release them (promoting the artifacts to the public).
 
 ### Something unclear?
-Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) to have a clear understanding how to do a release.
+Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) in detail, because everything important is described in detail there.
