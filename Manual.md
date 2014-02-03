@@ -1,9 +1,18 @@
-# Sample Usage
-
 If you have questions of how to use this parser, post a comment here, the answer can help other people.
 
-## Printing the CompilationUnit to System output
+### Maven
 
+To use JavaParser from a Maven project, add the dependency as follows:
+
+```xml
+<dependency>
+    <groupId>com.google.code.javaparser</groupId>
+    <artifactId>javaparser</artifactId>
+    <version>1.0.11</version>
+</dependency>
+```
+### Printing the CompilationUnit to System output
+```java
 public class CuPrinter {
 
     public static void main(String[] args) throws Exception {
@@ -22,9 +31,9 @@ public class CuPrinter {
         System.out.println(cu.toString());
     }
 }
-
-## Visiting class methods
-
+```
+### Visiting class methods
+```java
 public class MethodPrinter {
 
     public static void main(String[] args) throws Exception {
@@ -57,9 +66,9 @@ public class MethodPrinter {
         }
     }
 }
-
-## Changing methods from a class with a visitor
-
+```
+### Changing methods from a class with a visitor
+```java
 public class MethodChanger {
 
     public static void main(String[] args) throws Exception {
@@ -97,12 +106,11 @@ public class MethodChanger {
             // add the parameter to the method
             ASTHelper.addParameter(n, newArg);
         }
-
     }
 }
-
-## Changing methods from a class without a visitor
-
+```
+### Changing methods from a class without a visitor
+```java
 public class MethodChanger {
 
     public static void main(String[] args) throws Exception {
@@ -148,9 +156,9 @@ public class MethodChanger {
         ASTHelper.addParameter(n, newArg);
     }
 }
-
-## Creating a CompilationUnit from scratch
-
+```
+### Creating a CompilationUnit from scratch
+```java
 public class ClassCreator {
 
     public static void main(String[] args) throws Exception {
@@ -197,13 +205,4 @@ public class ClassCreator {
         return cu;
     }
 }
-
-## Maven
-
-To use JavaParser from a Maven project, add the dependency as follows:
-
-<dependency>
-    <groupId>com.google.code.javaparser</groupId>
-    <artifactId>javaparser</artifactId>
-    <version>1.0.11</version>
-</dependency>
+```
