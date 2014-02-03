@@ -175,7 +175,7 @@ public class ClassCreator {
     private static CompilationUnit createCU() {
         CompilationUnit cu = new CompilationUnit();
         // set the package
-        cu.setPakage(new PackageDeclaration(ASTHelper.createNameExpr("java.parser.test")));
+        cu.setPackage(new PackageDeclaration(ASTHelper.createNameExpr("java.parser.test")));
 
         // create the type declaration 
         ClassOrInterfaceDeclaration type = new ClassOrInterfaceDeclaration(ModifierSet.PUBLIC, false, "GeneratedClass");
