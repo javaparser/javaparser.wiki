@@ -10,6 +10,7 @@ A Java 7 Parser with AST generation and visitor support. The AST records the sou
 
 This parser was created using javacc (the java compiler compiler). All the nodes of the AST, visitors and other features was coded manually using the Eclipse IDE.
 
-Do you want to code for this project and solve some issues? Join the team and became a contributor.
+Do you want to code for this project and solve some issues? Fork the code and send your changes.
 
-[The build server](https://drone.io/github.com/matozoid/javaparser)
+* [[Manual]]
+* [[FAQ]]
