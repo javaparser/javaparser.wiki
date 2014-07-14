@@ -19,18 +19,23 @@ Not all the comments can be associated to one element, the remaining comments ar
 ### Examples
 
 `class A {
+
   // orphan comment
+
 }`
 
 In this case there is no element immediately following the orphan comment, therefore it is listed as an orphan comment of the element containing it (class A).
 
 `/* Comment of the class */
+
 class A { }`
 
 In this comment the is attributed to the class because it preceds it.
 
 `/* Orphan comment */
+
 /* Comment of the class */
+
 class A { }`
 
 Considering that an element cannot be attributed to a comment, the first comment will be an orphan comment, appearing in the list of orphan comments of the compilation unit (i.e., the node representing the whole file).
@@ -40,6 +45,7 @@ Considering that an element cannot be attributed to a comment, the first comment
 This comment is associated to the whole field, because it is the last (and only) node before the comment.
 
 `int a 
+
        = 0; // comment associated to zero`
 
 In this case the comment is associated to zero, because both zero and the field (which contains alzo the node 0) end in the same line but the 0 also start on this line, so it is preferred.
