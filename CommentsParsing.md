@@ -18,9 +18,9 @@ Not all the comments can be associated to one element, the remaining comments ar
 
 ### Examples
 
-```class A {
+<code>class A {
   // orphan comment
-}```
+}</code>
 
 In this case there is no element immediately following the orphan comment, therefore it is listed as an orphan comment of the element containing it (class A).
 
