@@ -26,33 +26,37 @@ class A {
 
 In this case there is no element immediately following the orphan comment, therefore it is listed as an orphan comment of the element containing it (class A).
 
-`/* Comment of the class */
-
+```java
+/* Comment of the class */
 class A { }`
+```
 
 In this comment the is attributed to the class because it preceds it.
 
-`/* Orphan comment */
-
+```java
+/* Orphan comment */
 /* Comment of the class */
-
-class A { }`
+class A { }
+```
 
 Considering that an element cannot be attributed to a comment, the first comment will be an orphan comment, appearing in the list of orphan comments of the compilation unit (i.e., the node representing the whole file).
 
-`int a = 0; // comment associated to the field`
+```java
+int a = 0; // comment associated to the field
+```
 
 This comment is associated to the whole field, because it is the last (and only) node before the comment.
 
-`int a 
-
-       = 0; // comment associated to zero`
+```java
+int a 
+       = 0; // comment associated to zero
+```
 
 In this case the comment is associated to zero, because both zero and the field (which contains alzo the node 0) end in the same line but the 0 also start on this line, so it is preferred.
 
-`// a comment
-int b; // another comment`
+```java
+// a comment
+int b; // another comment
+```
 
 In this case "another comment" is associated to the variable declaration, and because only one element can be associated to a single node "a comment" remains an orphan comment. 
-
-
