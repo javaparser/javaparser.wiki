@@ -7,4 +7,46 @@ Comments are parsed as all the other elements of the grammar, so we provide thei
 
 We also try to understand to which element they refer and attribute comments to the node we supposed being the target of that comment. Note that to do that we use some simple heuristics, and while this normally works quite well there are limitations and it is not possible to devise an algorithm able to understand with absolute accuracy which element is targeted by a comment.
 
-## Principle used to attribute comments
+### Principle used to attribute comments
+
+* Each element can have only comment associated
+* Line comments which follow an element on the same line are attributed to the last element present in the line which starts and end on the line. If no element start and end on the line, the comments is associated to the last node ending on that line. This kind of association is stronger in respect to the others.
+* Comments which are alone in one line (or more than one lines) are associated to the first element following them.
+* A comment cannot be associated to another comment (i.e., no comments commenting other comments)
+
+Not all the comments can be associated to one element, the remaining comments are considered _orphan comments_. They will be inserted in the list of orphan comments of the first node which contains them.
+
+### Examples
+
+`class A {
+  // orphan comment
+}`
+
+In this case there is no element immediately following the orphan comment, therefore it is listed as an orphan comment of the element containing it (class A).
+
+`/* Comment of the class */
+class A { }`
+
+In this comment the is attributed to the class because it preceds it.
+
+`/* Orphan comment */
+/* Comment of the class */
+class A { }`
+
+Considering that an element cannot be attributed to a comment, the first comment will be an orphan comment, appearing in the list of orphan comments of the compilation unit (i.e., the node representing the whole file).
+
+`int a = 0; // comment associated to the field`
+
+This comment is associated to the whole field, because it is the last (and only) node before the comment.
+
+`int a 
+       = 0; // comment associated to zero`
+
+In this case the comment is associated to zero, because both zero and the field (which contains alzo the node 0) end in the same line but the 0 also start on this line, so it is preferred.
+
+`// a comment
+int b; // another comment`
+
+In this case "another comment" is associated to the variable declaration, and because only one element can be associated to a single node "a comment" remains an orphan comment. 
+
+
