@@ -71,7 +71,7 @@ Due to the liberal nature of what is considered valid with regards to comment sy
 public static void main(String args[]) {
 }
 ```
-In this case a single comment is created for the block comment, for a which the contend is "A block comment that // Contains a line comment"
+In this case a single comment is created for the block comment, where the content is "A block comment that // Contains a line comment"
 
 ```java
 @Override
@@ -79,4 +79,4 @@ In this case a single comment is created for the block comment, for a which the 
 public int countVowels(String name) {
 }
 ```
-In this case the line comment attributes the comment to the return type of the methods, rather than the method itself.  This is because the start line number of a method is determined by it's first annotation; therefore all methods comments need to proceed annotations.
+In this case the line comment is attributed to the return type of the method, rather than the method itself.  This is because the start line number of a method is determined by it's first annotation; therefore all methods comments need to proceed annotations.
