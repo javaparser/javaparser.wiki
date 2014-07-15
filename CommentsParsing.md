@@ -16,7 +16,7 @@ We also try to understand to which element they refer and attribute comments to 
 
 Not all the comments can be associated to one element, the remaining comments are considered _orphan comments_. They will be inserted in the list of orphan comments of the first node which contains them.
 
-### Examples
+### Typical Use Examples
 
 ```java
 class A {
@@ -52,11 +52,31 @@ int a
        = 0; // comment associated to zero
 ```
 
-In this case the comment is associated to zero, because both zero and the field (which contains alzo the node 0) end in the same line but the 0 also start on this line, so it is preferred.
+In this case the comment is associated to zero, because both zero and the field (which contains also the node 0) end in the same line but the 0 also start on this line, so it is preferred.
 
 ```java
 // a comment
 int b; // another comment
 ```
 
-In this case "another comment" is associated to the variable declaration, and because only one element can be associated to a single node "a comment" remains an orphan comment. 
+In this case "another comment" is associated to the variable declaration, and because only one element can be associated to a single node "a comment" remains an orphan comment.
+
+### Atypical Use Examples 
+Due to the liberal nature of what is considered valid with regards to comment syntax they parser has had to make a number of sensible assumptions.
+
+```java
+/* A block comment that 
+// Contains a line comment
+*/
+public static void main(String args[]) {
+}
+```
+In this case a single comment is created for the block comment, for a which the contend is "A block comment that // Contains a line comment"
+
+```java
+@Override
+// Returns number of vowels in a name
+public int countVowels(String name) {
+}
+```
+In this case the line comment attributes the comment to the return type of the methods, rather than the method itself.  This is because the start line number of a method is determined by it's first annotation; therefore all methods comments need to proceed annotations.
