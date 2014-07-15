@@ -62,7 +62,7 @@ int b; // another comment
 In this case "another comment" is associated to the variable declaration, and because only one element can be associated to a single node "a comment" remains an orphan comment.
 
 ### Atypical Use Examples 
-Due to the liberal nature of what is considered valid with regards to comment syntax they parser has had to make a number of sensible assumptions.
+Due to the liberal nature of what is considered valid with regards to comment syntax the parser has had to make a number of sensible assumptions.
 
 ```java
 /* A block comment that 
