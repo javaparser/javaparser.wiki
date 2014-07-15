@@ -9,7 +9,7 @@ We also try to understand to which element they refer and attribute comments to 
 
 ### Principle used to attribute comments
 
-* Each element can have only comment associated
+* Each element can have only one comment associated
 * Line comments which follow an element on the same line are attributed to the last element present in the line which starts and end on the line. If no element start and end on the line, the comments is associated to the last node ending on that line. This kind of association is stronger in respect to the others.
 * Comments which are alone in one line (or more than one lines) are associated to the first element following them.
 * A comment cannot be associated to another comment (i.e., no comments commenting other comments)
@@ -28,7 +28,7 @@ In this case there is no element immediately following the orphan comment, there
 
 ```java
 /* Comment of the class */
-class A { }`
+class A { }
 ```
 
 In this comment the is attributed to the class because it preceds it.
