@@ -13,6 +13,7 @@ We also try to understand to which element they refer and attribute comments to 
 * Line comments which follow an element on the same line are attributed to the last element present in the line which starts and end on the line. If no element start and end on the line, the comments is associated to the last node ending on that line. This kind of association is stronger in respect to the others.
 * Comments which are alone in one line (or more than one lines) are associated to the first element following them.
 * A comment cannot be associated to another comment (i.e., no comments commenting other comments)
+* Comments not on the same line as other nodes and preceeding empty lines are considered orphans (this behavior can be changed using JavaParser.setDoNotAssignCommentsPreceedingEmptyLines(boolean) )
 
 Not all the comments can be associated to one element, the remaining comments are considered _orphan comments_. They will be inserted in the list of orphan comments of the first node which contains them.
 
@@ -32,6 +33,17 @@ class A { }
 ```
 
 In this comment the is attributed to the class because it preceds it.
+
+```java
+// comment attributed to the var
+int a;
+
+// orphan comment
+
+int b;
+```
+
+In this case the first comment is attributed to the declaration of variable a because it precedes it, while the second remains an orphan comment because empty lines separate it from the first node. If JavaParser.setDoNotAssignCommentsPreceedingEmptyLines(false) was invoked before parsing, also the second comment would have been associated to the following declaration.
 
 ```java
 /* Orphan comment */
