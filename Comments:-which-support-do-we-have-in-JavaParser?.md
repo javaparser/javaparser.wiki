@@ -2,7 +2,7 @@ JavaParser can be used in many different ways, therefore different users can nee
 
 We identified four typical scenarios:
 
-1. Some users are interested exclusively in the proper Abstract Syntax Tree and simply not care about comments, that is why comments parsing is optional. For example invoking the method [parse(final InputStream in, final String encoding, boolean considerComments)](http://matozoid.github.io/javaparser/javadoc-current/japa/parser/JavaParser.html#parse(java.io.File,%20java.lang.String,%20boolean)) the last parameter permits to specify whether or not comments should be parsed.
+1. Some users are interested exclusively in the proper Abstract Syntax Tree and not concerned with comments, that is why comments parsing is optional. For example invoking the method [parse(final InputStream in, final String encoding, boolean considerComments)](http://matozoid.github.io/javaparser/javadoc-current/japa/parser/JavaParser.html#parse(java.io.File,%20java.lang.String,%20boolean)) the last parameter permits to specify whether or not comments should be parsed.
 
 2. Other users could be interested to know which comments are present in a file, without the need to consider their position or the elements they refer to. We do provide a method to collect all the comments which are contained in a node and its children ([Node.getAllContainedComments()](http://matozoid.github.io/javaparser/javadoc-current/japa/parser/ast/Node.html#getAllContainedComments())). Calling this method on CompilationUnit gives all the comments in the source file.
 
