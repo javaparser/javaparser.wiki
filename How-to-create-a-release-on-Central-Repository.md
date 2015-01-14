@@ -4,8 +4,8 @@ This guide documents how to create a release of `javaparser` on [The Central Rep
 1. To be able to release artifacts on on the Central Repository, you must provide PGP signatures for all your artifacts (all files except checksums), and distribute your public key to a key server like http://pgp.mit.edu. Read How to Generate PGP Signatures with Maven for more information.
 * You must be confirmed by [Sonatype](https://issues.sonatype.org/browse/OSSRH) via an application to upload artifacts to the appropriate coordinates. See the guidelines [here](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates). You can see an example application for this project under https://issues.sonatype.org/browse/OSSRH-5465. In our case we use always the following criteria: 
   * Group Id: `com.github.javaparser`
-  * Project URL: https://github.com/javaparser/javaparser
-  * SCM url: https://github.com/javaparser/javaparser.git
+  * Project URL: `https://github.com/javaparser/javaparser`
+  * SCM url: `https://github.com/javaparser/javaparser.git`
 * Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) to have a clear understanding how to do a release 
 
 ### Stage a Release
