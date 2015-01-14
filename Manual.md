@@ -6,9 +6,9 @@ To use JavaParser from a Maven project, add the dependency as follows:
 
 ```xml
 <dependency>
-    <groupId>com.google.code.javaparser</groupId>
-    <artifactId>javaparser</artifactId>
-    <version>1.0.11</version>
+    <groupId>com.github.javaparser</groupId>
+    <artifactId>javaparser-core</artifactId>
+    <version>2.0.0</version>
 </dependency>
 ```
 ### Printing the CompilationUnit to System output
