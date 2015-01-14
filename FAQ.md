@@ -8,6 +8,6 @@ Q: Can we get the newest features in the Maven central repo, please?
 
 A: Yes; [[How to create a release on Central Repository]]
 
-Q: (Nobody ever asked for this ;) )
+Q: Can I check the status of the latest build?
  
-A: [The build server](https://drone.io/github.com/matozoid/javaparser)
+A: [The build server](https://drone.io/github.com/javaparser/javaparser/latest)
