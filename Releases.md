@@ -2,11 +2,11 @@ This guide documents how to create a release of `javaparser` on [The Central Rep
 
 ### Prerequisites
 1. To be able to release artifacts on on the Central Repository, you must provide PGP signatures for all your artifacts (all files except checksums), and distribute your public key to a key server like http://pgp.mit.edu. Read How to Generate PGP Signatures with Maven for more information.
-* You must be confirmed by [Sonatype](https://issues.sonatype.org/browse/OSSRH) via an application to upload artifacts to the appropriate coordinates. See the guidelines [here](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates). You can see an example application for this project under https://issues.sonatype.org/browse/OSSRH-5465. In our case we use always the following criteria: 
+2. You must be confirmed by [Sonatype](https://issues.sonatype.org/browse/OSSRH) via an application to upload artifacts to the appropriate coordinates. See the guidelines [here](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates). You can see an example application for this project under https://issues.sonatype.org/browse/OSSRH-5465. In our case we use always the following criteria: 
   * Group Id: `com.github.javaparser`
   * Project URL: `https://github.com/javaparser/javaparser`
   * SCM url: `https://github.com/javaparser/javaparser.git`
-* Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) to have a clear understanding how to do a release 
+3. Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) to have a clear understanding how to do a release 
 
 ### Stage a Release
 First you need to prepare a release before uploading any artifact:
@@ -27,3 +27,5 @@ To release the uploaded artifacts, open your favorite browser and go to https://
 
 ### Something unclear?
 Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) in detail, because everything important is described in detail there.
+
+See extended [Sonatype Release](http://nicholaspaulsmith.com/maven-sonatype-release/) Guide
