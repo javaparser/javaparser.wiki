@@ -1,3 +1,5 @@
+## How comments get assigned to specific elements
+
 Three different kinds of comments are parsed:
 * Line comments (from // to end line)
 * Block comments (from /* to */)
