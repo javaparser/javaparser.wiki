@@ -1,3 +1,5 @@
+## Support is available for comments in the JavaParser
+
 JavaParser can be used in many different ways, therefore different users can need different levels of support for parsing comments.
 
 We identified four typical scenarios:
