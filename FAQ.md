@@ -6,7 +6,7 @@ A: Yes, the JavaParser don't initialize empty lists. It will be needed to check 
 
 Q: Can we get the newest features in the Maven central repo, please?
 
-A: Yes; [[How to create a release on Central Repository]]
+A: Yes; [How to create a release on Central Repository](https://github.com/javaparser/javaparser/wiki/Releases)
 
 Q: Can I check the status of the latest build?
  
