@@ -5,13 +5,13 @@ At the beginning (in a far far distant time) the grammar was located at src/main
 
 Shelby's comment's patch
 ------------------------
-
+```
 commit 6f070b8d84c4ef5a99ad23f167439777a29f3f2d
 Author: matozoid <lol@meuk.info>
 Date:   Sun Oct 30 18:23:58 2011 +0100
 
     * Apply "comments patch": http://code.google.com/p/javaparser/issues/detail?id=9#c19
-
+```
 https://github.com/javaparser/javaparser/commit/6f070b8d84c4ef5a99ad23f167439777a29f3f2d
 
 Diff for shelby's comment's patch :
@@ -19,7 +19,7 @@ git diff -b -w 9eef622a4cec619c7c2188b531e678833d46fe3b..6f070b8d84c4ef5a99ad23f
 
 Renamed to src/main/javacc/java_1_5.jj
 --------------------------------------
-
+```
 commit d1ef188a5b099babf8e90eed9082257b52fc53cf
 Author: matozoid <lol@meuk.info>
 Date:   Sun Oct 30 19:29:19 2011 +0100
@@ -27,10 +27,10 @@ Date:   Sun Oct 30 19:29:19 2011 +0100
     * Put jj file in generate-sources cycle.
 
  8 files changed, 3422 insertions(+), 4560 deletions(-)
-
+```
 Various fixes
 -------------
-
+```
 commit 67dda6ae92fcd5c6007da69bf3da1ac5fb9563b3
 Author: Chao Shi <stepinto@live.com>
 Date:   Mon Mar 11 23:30:12 2013 +0800
@@ -58,13 +58,15 @@ Author: Chao Shi <stepinto@live.com>
 Date:   Tue Jan 8 20:15:09 2013 +0800
 
     Improve performance by not keeping all comment tokens in memory
-
+```
 
 Notamment:
+```
 -    private Set<Token> special_tokens = null;
 +    private Token last_special_token = null;
+```
 
-
+```
 commit 0f51a40892316c14ed5c8fc143176197c59a3326
 Merge: 478dba0 65943ea
 Author: matozoid <hexagonaal@gmail.com>
@@ -100,20 +102,23 @@ Date:   Thu Aug 30 17:41:12 2012 +0700
     Support for comments inside different parts of 'if' statement
     
     Signed-off-by: Alexey Morozov <morozov@ac-sw.com>
+```
 
 Support for Java 7
 ------------------
 
+```
 commit 19c23383ff93769a6a74811e012d3c811fcb5121
 Author: Donny Nadolny <donny.nadolny@gmail.com>
 Date:   Sat Sep 14 14:33:45 2013 -0400
 
     Java 7 support: all done, change filename/comments/readme/pom to say 1.7 instead of 1.5
+```
 
 Notamment:
-Renamed src/main/javacc/java_1_5.jj -> src/main/javacc/java_1_7.jj
+  Renamed src/main/javacc/java_1_5.jj -> src/main/javacc/java_1_7.jj
 
-
+```
 commit cfc05114e4036cebcdfb5ef7e534cb84f4e68e02
 Author: Donny Nadolny <donny.nadolny@gmail.com>
 Date:   Sat Sep 14 14:28:54 2013 -0400
@@ -137,11 +142,12 @@ Author: Donny Nadolny <donny.nadolny@gmail.com>
 Date:   Sat Sep 14 11:50:10 2013 -0400
 
     Java 7 support: binary literals and underscores in numeric literals
-
+```
 
 Various work on comments
 ------------------------
 
+```
 commit 17229be0bf37d47628d6055ca0252d3f80724590
 Author: Federico Tomassetti <f.tomassetti@gmail.com>
 Date:   Thu Oct 24 20:17:45 2013 +0200
@@ -153,12 +159,18 @@ Author: Federico Tomassetti <f.tomassetti@gmail.com>
 Date:   Thu Oct 24 18:02:38 2013 +0200
 
     Working on comments dumping...
+```
 
+To spot the differences:
+```
 git diff -w -b  16b1771dee2f449f81e89398fc56f97fce290a03..3f2c603c32e17f5181fc20383539b571bcada8c0 -- src/main/javacc/java_1_7.jj
+```
 
+```
 commit 16b1771dee2f449f81e89398fc56f97fce290a03
 Author: Federico Tomassetti <f.tomassetti@gmail.com>
 Date:   Mon Oct 21 18:24:46 2013 +0200
 
     Avoiding comments to be associated to other comments
     (Node.setComment should not be used on Comment)
+```
