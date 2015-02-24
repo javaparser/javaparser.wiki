@@ -12,10 +12,13 @@ Date:   Sun Oct 30 18:23:58 2011 +0100
 
     * Apply "comments patch": http://code.google.com/p/javaparser/issues/detail?id=9#c19
 ```
-https://github.com/javaparser/javaparser/commit/6f070b8d84c4ef5a99ad23f167439777a29f3f2d
+
+[https://github.com/javaparser/javaparser/commit/6f070b8d84c4ef5a99ad23f167439777a29f3f2d]
 
 Diff for shelby's comment's patch :
+```
 git diff -b -w 9eef622a4cec619c7c2188b531e678833d46fe3b..6f070b8d84c4ef5a99ad23f167439777a29f3f2d -- src/main/java/japa/parser/java_1_5.jj
+```
 
 Renamed to src/main/javacc/java_1_5.jj
 --------------------------------------
@@ -60,7 +63,7 @@ Date:   Tue Jan 8 20:15:09 2013 +0800
     Improve performance by not keeping all comment tokens in memory
 ```
 
-Notamment:
+Including:
 ```
 -    private Set<Token> special_tokens = null;
 +    private Token last_special_token = null;
@@ -115,7 +118,7 @@ Date:   Sat Sep 14 14:33:45 2013 -0400
     Java 7 support: all done, change filename/comments/readme/pom to say 1.7 instead of 1.5
 ```
 
-Notamment:
+Including:
   Renamed src/main/javacc/java_1_5.jj -> src/main/javacc/java_1_7.jj
 
 ```
