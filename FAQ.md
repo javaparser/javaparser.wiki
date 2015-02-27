@@ -2,7 +2,7 @@
 
 Q: Methods who return lists will always return null if there is no element in the list? 
 
-A: Yes, the JavaParser don't initialize empty lists. It will be needed to check if it is null when accessing the getter. To initialize a list is necessary to call the setter method with a instance of a List. This may change, check [this issue](https://github.com/matozoid/javaparser/issues/3)
+A: No, they _could_ return null or they could return an empty list. JavaParser try to not initialize empty lists. It will be needed to check if it is null when accessing the getter. To initialize a list is necessary to call the setter method with a instance of a List. This may change, check [this issue](https://github.com/javaparser/javaparser/issues/3)
 
 Q: Can we get the newest features in the Maven central repo, please?
 
