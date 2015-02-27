@@ -10,4 +10,4 @@ A: Yes; [How to create a release on Central Repository](https://github.com/javap
 
 Q: Can I check the status of the latest build?
  
-A: [The build server](https://drone.io/github.com/javaparser/javaparser/latest)
+A: [The build server](https://travis-ci.org/javaparser/javaparser)
