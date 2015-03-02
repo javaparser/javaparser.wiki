@@ -1,4 +1,4 @@
-# 2.1.0
+# 2.1.0-SNAPSHOT
 * Features
   * [#75 performance improvement for `PositionUtils.sortByBeginPosition`](https://github.com/javaparser/javaparser/issues/75)
   * [#64 In getDeclarationAsString parameter names should be optional](https://github.com/javaparser/javaparser/issues/64)
@@ -14,6 +14,8 @@
   * [#89 CommentsParser.State contains unused fields](https://github.com/javaparser/javaparser/issues/89)
   * Switched from drone.io to [Travis](https://travis-ci.org/javaparser/javaparser)
   * [#105 Enforce compiling the library for a certain Java version](https://github.com/javaparser/javaparser/pull/105)
+
+[Code changes](https://github.com/javaparser/javaparser/compare/javaparser-parent-2.0.0...master)
 
 # 2.0.0
 * support Java 8
