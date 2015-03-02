@@ -4,6 +4,7 @@
 * [[Comments (Features)]]
 * [[Comments (Attribution)]]
 * [[FAQ]]
+* [[Changelog]]
 
 ####Committer Help
 * [[Releases]]
