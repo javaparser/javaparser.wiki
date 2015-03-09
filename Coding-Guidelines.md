@@ -1,10 +1,8 @@
-Coding Style
-============
+# Coding Style
 
 TODO
 
-Adding new files
-================
+# Adding new files
 
 Newly added files must contain the correct Copyright and License header comment:
 ```
@@ -33,5 +31,34 @@ Newly added files must contain the correct Copyright and License header comment:
 
 To configure your IDE to automatically add the header see the [IDE Settings](https://github.com/javaparser/javaparser/wiki/Coding-Guidelines#ide-settings) section below.
 
-IDE Settings
-============
+# IDE Settings
+
+## IDEA
+
+### Copyright and License
+Go to 'Settings > Editor > Copyright > Copyright Profiles'. Click the '+' button to add a 'JavaParser' profile with the following text:
+```
+Copyright (C) 2007-2010 Júlio Vilmar Gesser.
+Copyright (C) 2011, 2013-2015 The JavaParser Team.
+
+This file is part of JavaParser.
+
+JavaParser is free software: you can redistribute it and/or modify
+it under the terms of the GNU Lesser General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+JavaParser is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public License
+along with JavaParser.  If not, see <http://www.gnu.org/licenses/>.
+```
+
+Then go up to 'Settings > Editor > Copyright' and select 'JavaParser' as the 'Default project copyright' (this applies to the current project).
+
+## Eclipse
+
+TODO
