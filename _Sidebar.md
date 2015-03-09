@@ -6,9 +6,13 @@
 * [[FAQ]]
 * [[Changelog]]
 
+####Contributor Help
+* [[Coding Guidelines]]
+
 ####Committer Help
 * [[Releases]]
 * [[Testing]]
-* [[Coding Guidelines]]
+
+###Notes About the Project
 * [[Grammar Evolution History]]
  
