@@ -9,5 +9,6 @@
 ####Committer Help
 * [[Releases]]
 * [[Testing]]
+* [[Coding Guidelines]]
 * [[Grammar Evolution History]]
  
