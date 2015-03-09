@@ -6,7 +6,7 @@ TODO
 Adding new files
 ================
 
-Newly added files must contain the correct Copyright and Licence header:
+Newly added files must contain the correct Copyright and License header comment:
 ```
 /*
  * Copyright (C) 2007-2010 Júlio Vilmar Gesser.
@@ -29,6 +29,9 @@ Newly added files must contain the correct Copyright and Licence header:
  */
 
 ```
+**WARNING:** Notice that there is an empty line between the Copyright and License comment and the package declaration.
 
-Preferences for IDE
-===================
+To configure your IDE to automatically add the header see the 
+
+IDE Settings
+============
