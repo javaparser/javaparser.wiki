@@ -31,7 +31,7 @@ Newly added files must contain the correct Copyright and License header comment:
 ```
 **WARNING:** Notice that there is an empty line between the Copyright and License comment and the package declaration.
 
-To configure your IDE to automatically add the header see the 
+To configure your IDE to automatically add the header see the [IDE Settings](https://github.com/javaparser/javaparser/wiki/Coding-Guidelines#ide-settings) section below.
 
 IDE Settings
 ============
