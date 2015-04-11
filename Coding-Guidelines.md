@@ -72,6 +72,13 @@ Then go up to 'Settings > Editor > Copyright' and select 'JavaParser' as the 'De
 
 Import formatter settings dev-files/JavaParser-eclipse.xml
 
+In 'Preferences > Java> Editor > Save Actions' select items as follows:
+
+* [y] Perform the selected actions on save
+  * [y] Format source code
+    * [n] Format all lines
+    * [y] Format edited lines
+
 ### Copyright and License
 
 TODO
