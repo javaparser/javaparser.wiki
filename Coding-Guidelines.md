@@ -37,12 +37,9 @@ To configure your IDE to automatically add the header see the [IDE Settings](htt
 
 ### Code Style
 
-Copy dev-files/JavaParser-idea.xml to .IdeaIC14/config/codestyles/
+Copy `dev-files/JavaParser-idea.xml` to `.IdeaIC14/config/codestyles/` and select it 'Settings > Editor > Code Style'.
 
-And select it 'Settings > Editor > Code Style'
-
-In 'Settings > Editor > General'
-
+In 'Settings > Editor > General':
 * Other
   * Strip trailing spaces on Save: 'Modified Lines'
     * [y] Ensure line feed at file end on Save
@@ -79,7 +76,6 @@ Then go up to 'Settings > Editor > Copyright' and select 'JavaParser' as the 'De
 Import formatter settings dev-files/JavaParser-eclipse.xml
 
 In 'Preferences > Java> Editor > Save Actions' select items as follows:
-
 * [y] Perform the selected actions on save
   * [y] Format source code
     * [n] Format all lines
