@@ -37,7 +37,7 @@ To configure your IDE to automatically add the header see the [IDE Settings](htt
 
 ### Code Style
 
-Copy `dev-files/JavaParser-idea.xml` to `.IdeaIC14/config/codestyles/` and select it 'Settings > Editor > Code Style'.
+Copy `dev-files/JavaParser-idea.xml` to `.IdeaIC14/config/codestyles/` and select it in 'Settings > Editor > Code Style'.
 
 In 'Settings > Editor > General':
 * Other
