@@ -35,6 +35,12 @@ To configure your IDE to automatically add the header see the [IDE Settings](htt
 
 ## IDEA
 
+### Code Style
+
+Copy JavaParser.xml to .IdeaIC14/config/codestyles/
+
+And select it 'Settings > Editor > Code Style'
+
 ### Copyright and License
 Go to 'Settings > Editor > Copyright > Copyright Profiles'. Click the '+' button to add a 'JavaParser' profile with the following text:
 ```
