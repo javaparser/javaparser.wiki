@@ -41,6 +41,12 @@ Copy dev-files/JavaParser-idea.xml to .IdeaIC14/config/codestyles/
 
 And select it 'Settings > Editor > Code Style'
 
+In 'Settings > Editor > General'
+
+* Other
+  * Strip trailing spaces on Save: 'Modified Lines'
+    * [y] Ensure line feed at file end on Save
+
 ### Copyright and License
 
 Go to 'Settings > Editor > Copyright > Copyright Profiles'. Click the '+' button to add a 'JavaParser' profile with the following text:
