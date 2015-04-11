@@ -37,11 +37,12 @@ To configure your IDE to automatically add the header see the [IDE Settings](htt
 
 ### Code Style
 
-Copy JavaParser-idea.xml to .IdeaIC14/config/codestyles/
+Copy dev-files/JavaParser-idea.xml to .IdeaIC14/config/codestyles/
 
 And select it 'Settings > Editor > Code Style'
 
 ### Copyright and License
+
 Go to 'Settings > Editor > Copyright > Copyright Profiles'. Click the '+' button to add a 'JavaParser' profile with the following text:
 ```
 Copyright (C) 2007-2010 Júlio Vilmar Gesser.
@@ -66,5 +67,11 @@ along with JavaParser.  If not, see <http://www.gnu.org/licenses/>.
 Then go up to 'Settings > Editor > Copyright' and select 'JavaParser' as the 'Default project copyright' (this applies to the current project).
 
 ## Eclipse
+
+### Code Style
+
+Import formatter settings dev-files/JavaParser-eclipse.xml
+
+### Copyright and License
 
 TODO
