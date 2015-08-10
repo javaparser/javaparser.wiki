@@ -1,5 +1,13 @@
 This guide documents how to create a release of `javaparser` on [The Central Repository](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.google.code.javaparser%22).
 
+## Tasks
+
+1. Release jar to Maven Central (See Below)
+2. Update `readme.md` with new current version number
+3. Push new JavaDoc to gh-pages branch
+
+## Maven Release Process
+
 ### Prerequisites
 1. To be able to release artifacts on on the Central Repository, you must provide PGP signatures for all your artifacts (all files except checksums), and distribute your public key to a key server like http://pgp.mit.edu. Read How to Generate PGP Signatures with Maven for more information.
 2. You must be confirmed by [Sonatype](https://issues.sonatype.org/browse/OSSRH) via an application to upload artifacts to the appropriate coordinates. See the guidelines [here](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates). You can see an example application for this project under https://issues.sonatype.org/browse/OSSRH-5465. In our case we use always the following criteria: 
