@@ -1,5 +1,3 @@
-This guide documents how to create a release of `javaparser` on [The Central Repository](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.google.code.javaparser%22).
-
 ## Tasks
 
 1. Release jar to Maven Central (See Below)
@@ -7,6 +5,8 @@ This guide documents how to create a release of `javaparser` on [The Central Rep
 3. Push new JavaDoc to gh-pages branch
 
 ## Maven Release Process
+
+This guide documents how to create a release of `javaparser` on [The Central Repository](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.google.code.javaparser%22).
 
 ### Prerequisites
 1. To be able to release artifacts on on the Central Repository, you must provide PGP signatures for all your artifacts (all files except checksums), and distribute your public key to a key server like http://pgp.mit.edu. Read How to Generate PGP Signatures with Maven for more information.
