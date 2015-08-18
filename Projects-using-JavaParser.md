@@ -14,7 +14,7 @@ Thanks for your support!
 
 * Annox (http://confluence.highsource.org/display/ANX/Home - https://java.net/projects/annox/) – (last-updated: 02 Aug 2014)
 
-* Graddle Harmcrest Plugin (https://github.com/signed/gradle-hamcrest-plugin) – (last-updated: 6 Sep 2014)
+* Gradle Harmcrest Plugin (https://github.com/signed/gradle-hamcrest-plugin) – (last-updated: 6 Sep 2014)
 
 * Write It Once (Can't find web site - http://mvnrepository.com/artifact/org.simart/write-it-once-source/0.6.5) – (last-released: Jan 13, 2015)
 
