@@ -2,13 +2,13 @@ This is a partial list of projects using JavaParser. It has been mostly compiled
 
 Thanks for your support!
 
-# Users of 2.0.0
+# Users of 2.0.0 and upwards
 
 * Codeline Enforcer (https://github.com/talios/codeline-enforcer-rule) – (last-updated: 28 Jan 2015)
 
 * Koan Annotations (https://github.com/SmiddyPence/koan-annotations) – Moved to JavaParser 2.0.0 on the 14/01/2015 for their 1.0.3 version yet to be released. (last-updated: Feb 23, 2015) – @SmiddyPence's project
 
-# Users of 1.0.11
+# Users of 1.0.11 and below
 
 * JAXB2 Basics (http://static.highsource.org/jaxb2-basics/) – (last-updated: 25 Sep 2014)
 
@@ -24,12 +24,9 @@ Thanks for your support!
 
 * madprogger MetaModel generator (https://github.com/madprogger/metamodel) – (last-updated: 2 Dec 2014)
 
-# Users of 1.0.10
-
 * ScalaGen (https://github.com/mysema/scalagen) – (last-updated: 26 Jan 2014)
-* SimpleFunctionalTest (https://github.com/slezier/SimpleFunctionalTest) – (last-updated: Feb 28, 2015)
 
-# Users of 1.0.9
+* SimpleFunctionalTest (https://github.com/slezier/SimpleFunctionalTest) – (last-updated: Feb 28, 2015)
 
 * Kuali Rice Development Tools (https://www.kuali.org/rice - https://svn.kuali.org/repos/) - (last-released: Jan 31, 2015)
 
@@ -39,8 +36,6 @@ Thanks for your support!
 
 * ut-maven-plugin (http://www.shenyanchao.cn/ut-maven-plugin/ - https://github.com/blueshen/ut-maven-
 plugin) – (last-updated: 2 Jan 2014)
-
-# Users of 1.0.8
 
 * SeSAM annotations core support (https://code.google.com/p/acris/source/browse/sesam-annotation-supports/sesam-annotation-core-support/?repo=sesam) – Also uses ecj, javassist and cglib in the same project, so they might be interested in model support. (last-updated: Feb 5, 2015)
 
@@ -73,8 +68,6 @@ plugin) – (last-updated: 2 Jan 2014)
 * Mule Cloud Connector Generator (https://github.com/zauberlabs/cloudconnect) – Up to version 1.0. Now uses javac tree.
 
 * Japid (https://github.com/branaway/Japid) – (last-updated: 17 Jul 2014)
-
-# Users of 1.0.1
 
 * Wikbook – https://code.google.com/p/wikbook (last-updated: 22 May 2014)
 
