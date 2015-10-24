@@ -10,6 +10,8 @@ Thanks for your support!
 
 # Users of 1.0.11 and below
 
+* java-method-beautifier (https://bitbucket.org/bernieschulenburg/java-method-beautifier)
+
 * JAXB2 Basics (http://static.highsource.org/jaxb2-basics/) – (last-updated: 25 Sep 2014)
 
 * Annox (http://confluence.highsource.org/display/ANX/Home - https://java.net/projects/annox/) – (last-updated: 02 Aug 2014)
