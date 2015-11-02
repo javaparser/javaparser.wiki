@@ -3,6 +3,7 @@
 * [[Manual]]
 * [[Comments (Features)]]
 * [[Comments (Attribution)]]
+* [[JavaParser-Roadmap]]
 * [[FAQ]]
 * [[Changelog]]
 
