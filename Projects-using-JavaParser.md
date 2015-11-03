@@ -8,6 +8,10 @@ Thanks for your support!
 
 * Koan Annotations (https://github.com/SmiddyPence/koan-annotations) – Moved to JavaParser 2.0.0 on the 14/01/2015 for their 1.0.3 version yet to be released. (last-updated: Feb 23, 2015) – @SmiddyPence's project
 
+* JavaBuilder (https://github.com/dorkbox/JavaBuilder) 
+
+* java-symbol-solver (https://github.com/ftomassetti/java-symbol-solver)
+
 # Users of 1.0.11 and below
 
 * java-method-beautifier (https://bitbucket.org/bernieschulenburg/java-method-beautifier)
