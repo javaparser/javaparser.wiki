@@ -206,3 +206,121 @@ public class ClassCreator {
     }
 }
 ```
+### Remove / Delete Node from AST
+Task is delete a=20 from here:
+
+    class D {
+
+    public int foo(int e) {
+        int a = 20;
+    }
+    }
+
+How to do:
+
+    class MyVisitor extends ModifierVisitorAdapter
+    {
+    @Override
+    public Node visit(VariableDeclarator declarator, Object args)
+    {
+        if (declarator.getId().getName().equals("a") && declarator.getInit().toString().equals("20"))
+        {
+            return null;
+        }
+        return declarator;
+    }
+    }
+
+In result you'll recieve this:
+
+    class D {
+
+    public int foo(int e) {
+        int ;
+    }
+    }
+
+To avoid empty "int ;" the actions are bit harder - you have to start visits from Parent of Declarator and of parent of parent of Declarator ... The magic comand here is 
+     super.visit(declarationExpr, args); 
+It means that visitor will go to inners Nodes
+
+all code:
+```java
+public class GitHubTest {
+
+    public static void main(String...args) throws Exception {
+
+        /*file1:
+        class D {
+
+    public int foo(int e) {
+        int a = 20,
+        return  100;
+    }
+    */
+        FileInputStream file1 = new FileInputStream("forGitHubTest.java");
+        CompilationUnit cu = getCompilationUnit(file1);
+        String result = cu.toString();
+        new MyVisitor().visit(cu, null);
+        System.out.println(cu.toString());
+
+    }
+
+    public static CompilationUnit getCompilationUnit(InputStream in) {
+        try {
+            CompilationUnit cu;
+            try {
+                // parse the file
+                cu = JavaParser.parse(in);
+                return cu;
+            } finally {
+                in.close();
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return null;
+    }
+}
+
+class MyVisitor extends ModifierVisitorAdapter
+{
+
+    @Override
+    public Node visit (ExpressionStmt stmt, Object args)
+    {
+        super.visit(stmt,args);
+        if (stmt.getExpression()==null)
+        {
+            return null;
+        }
+        return stmt;
+    }
+
+    @Override
+    public Node visit (VariableDeclarationExpr declarationExpr, Object args)
+    {
+        //просматриваем все объявления
+        //в каждом объявлении может быть несколько инициализаций, просматриваем все инициализации в каждом объявлении
+        super.visit(declarationExpr, args);
+
+        //если в данном объвлении не осталось ничего кроме типа, например "int ", то ее нужно удалить
+        if (declarationExpr.getVars().isEmpty()) {
+            return null;
+        }
+
+        return declarationExpr;
+    }
+
+    @Override
+    public Node visit(VariableDeclarator declarator, Object args)
+    {
+        if (declarator.getId().getName().equals("a") && declarator.getInit().toString().equals("20"))
+        {
+            return null;
+        }
+        return declarator;
+    }
+
+}
+```
