@@ -209,40 +209,40 @@ public class ClassCreator {
 ```
 ### Remove / Delete Node from AST
 Task is delete a=20 from here:
-
+```java
     class D {
 
-    public int foo(int e) {
-        int a = 20;
+        public int foo(int e) {
+            int a = 20;
+        }
     }
-    }
-
+```
 How to do:
-
+```java
     class MyVisitor extends ModifierVisitorAdapter
     {
-    @Override
-    public Node visit(VariableDeclarator declarator, Object args)
-    {
-        if (declarator.getId().getName().equals("a") && declarator.getInit().toString().equals("20"))
+        @Override
+        public Node visit(VariableDeclarator declarator, Object args)
         {
-            return null;
+            if (declarator.getId().getName().equals("a") && declarator.getInit().toString().equals("20"))
+            {
+                return null;
+            }
+            return declarator;
         }
-        return declarator;
     }
-    }
-
-In result you'll recieve this:
-
+```
+In result you'll receive this:
+```java
     class D {
 
-    public int foo(int e) {
-        int ;
+        public int foo(int e) {
+            int ;
+        }
     }
-    }
-
+```
 To avoid empty "int ;" the actions are bit harder - you have to start visits from Parent of Declarator and of parent of parent of Declarator ... The magic comand here is 
-     super.visit(declarationExpr, args); 
+     `super.visit(declarationExpr, args); `
 It means that visitor will go to inners Nodes
 
 all code:
