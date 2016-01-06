@@ -4,6 +4,8 @@ Thanks for your support!
 
 # Users of 2.0.0 and upwards
 
+* Vim-JavaComplete2 (https://github.com/artur-shaik/vim-javacomplete2) - (last-update:  5 Jan 2016) - @artur-shaik's project
+
 * Codeline Enforcer (https://github.com/talios/codeline-enforcer-rule) – (last-updated: 28 Jan 2015)
 
 * Koan Annotations (https://github.com/SmiddyPence/koan-annotations) – Moved to JavaParser 2.0.0 on the 14/01/2015 for their 1.0.3 version yet to be released. (last-updated: Feb 23, 2015) – @SmiddyPence's project
