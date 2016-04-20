@@ -38,7 +38,7 @@ Thanks for your support!
 
 * Kuali Rice Development Tools (https://www.kuali.org/rice - https://svn.kuali.org/repos/) - (last-released: Jan 31, 2015)
 
-* GraphWalker Java (http://graphwalker.org/index - https://github.com/GraphWalker/graphwalker-project) - (last-updated: Mar 4, 2015)
+* GraphWalker Java (http://graphwalker.github.io - https://github.com/GraphWalker/graphwalker-project) - (last-updated: Apr 15, 2016)
 
 * Quality-Check (https://github.com/before/quality-check) – (last-updated: Jul 16, 2014) @before's project
 
