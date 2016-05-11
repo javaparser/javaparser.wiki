@@ -251,14 +251,6 @@ public class GitHubTest {
 
     public static void main(String...args) throws Exception {
 
-        /*file1:
-        class D {
-
-    public int foo(int e) {
-        int a = 20,
-        return  100;
-    }
-    */
         FileInputStream file1 = new FileInputStream("forGitHubTest.java");
         CompilationUnit cu = getCompilationUnit(file1);
         String result = cu.toString();
@@ -301,11 +293,8 @@ class MyVisitor extends ModifierVisitorAdapter
     @Override
     public Node visit (VariableDeclarationExpr declarationExpr, Object args)
     {
-        //просматриваем все объявления
-        //в каждом объявлении может быть несколько инициализаций, просматриваем все инициализации в каждом объявлении
         super.visit(declarationExpr, args);
 
-        //если в данном объвлении не осталось ничего кроме типа, например "int ", то ее нужно удалить
         if (declarationExpr.getVars().isEmpty()) {
             return null;
         }
