@@ -1,5 +1,8 @@
 # Coding Style
 
+- indent with four spaces
+- wrap lines at 120 characters
+
 TODO
 
 # Adding new files
