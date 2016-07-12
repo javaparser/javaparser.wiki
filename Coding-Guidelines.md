@@ -2,8 +2,8 @@
 
 - indent with four spaces
 - wrap lines at 120 characters
-
-TODO
+- type and method annotations go on a separate line
+- wrapped arguments are aligned to opening parenthesis
 
 # Adding new files
 
