@@ -1,8 +1,10 @@
 ## Tasks
 
-1. Release jar to Maven Central (See Below)
-2. Update `readme.md` with new current version number
-3. Push new JavaDoc to gh-pages branch
+1. Update Copyright end year in all files
+2. Make a list of changes - check the milestone in github
+2. Release jar to Maven Central (See Below)
+3. Update `readme.md` with new current version number
+4. Push new JavaDoc to gh-pages branch
 
 ## Maven Release Process
 
