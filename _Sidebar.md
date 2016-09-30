@@ -5,7 +5,6 @@
 * [[Comments (Attribution)]]
 * [[Roadmap]]
 * [[FAQ]]
-* [[Changelog]]
 
 ####Contributor Help
 * [[Coding Guidelines]]
