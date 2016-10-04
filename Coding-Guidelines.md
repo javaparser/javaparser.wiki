@@ -43,6 +43,9 @@ To configure your IDE to automatically add the header see the [IDE Settings](htt
 
 Copy `dev-files/JavaParser-idea.xml` to `.IdeaIC14/config/codestyles/` and select it in 'Settings > Editor > Code Style'.
 
+In 'Settings > Editor > Code Style' select item as follows:
+*  [y] Wrap when typing reaches right margin
+
 In 'Settings > Editor > General':
 * Other
   * Strip trailing spaces on Save: 'Modified Lines'
@@ -80,6 +83,8 @@ Then go up to 'Settings > Editor > Copyright' and select 'JavaParser' as the 'De
 
 Import formatter settings dev-files/JavaParser-eclipse.xml
 
+Go to 'Window > Preferences > Java > Code Style > Formatter and select JavaParser-eclipse.xml.
+
 In 'Preferences > Java> Editor > Save Actions' select items as follows:
 * [y] Perform the selected actions on save
   * [y] Format source code
@@ -88,4 +93,33 @@ In 'Preferences > Java> Editor > Save Actions' select items as follows:
 
 ### Copyright and License
 
-TODO
+Go to 'Window > Preferences > Java > Code Style > Code Templates ', expands Code and select “New Java Files”, click 'Edit' to add the following text:
+
+```
+/*
+ * Copyright (C) 2007-2010 Júlio Vilmar Gesser.
+ * Copyright (C) 2011, 2013-2016 The JavaParser Team.
+ *
+ * This file is part of JavaParser.
+ * 
+ * JavaParser can be used either under the terms of
+ * a) the GNU Lesser General Public License as published by
+ *     the Free Software Foundation, either version 3 of the License, or
+ *     (at your option) any later version.
+ * b) the terms of the Apache License 
+ *
+ * You should have received a copy of both licenses in LICENCE.LGPL and
+ * LICENCE.APACHE. Please refer to those files for details.
+ *
+ * JavaParser is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU Lesser General Public License for more details.
+ */
+
+${filecomment}
+${package_declaration}
+
+${typecomment}
+${type_declaration}
+```
