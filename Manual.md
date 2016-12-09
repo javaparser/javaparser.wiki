@@ -1,16 +1,5 @@
-If you have questions of how to use this parser, post a comment here, the answer can help other people.
+# Manual
 
-### Maven
-
-To use JavaParser from a Maven project, add the dependency as follows:
-
-```xml
-<dependency>
-    <groupId>com.github.javaparser</groupId>
-    <artifactId>javaparser-core</artifactId>
-    <version>3.0.0-RC.1</version>
-</dependency>
-```
 ### Printing the CompilationUnit to System output
 ```java
 public class CuPrinter {
@@ -19,13 +8,8 @@ public class CuPrinter {
         // creates an input stream for the file to be parsed
         FileInputStream in = new FileInputStream("test.java");
 
-        CompilationUnit cu;
-        try {
-            // parse the file
-            cu = JavaParser.parse(in);
-        } finally {
-            in.close();
-        }
+        // parse the file
+        CompilationUnit cu = JavaParser.parse(in);
 
         // prints the resulting compilation unit to default system output
         System.out.println(cu.toString());
@@ -40,28 +24,22 @@ public class MethodPrinter {
         // creates an input stream for the file to be parsed
         FileInputStream in = new FileInputStream("test.java");
 
-        CompilationUnit cu;
-        try {
-            // parse the file
-            cu = JavaParser.parse(in);
-        } finally {
-            in.close();
-        }
+        // parse it
+        CompilationUnit cu = JavaParser.parse(in);
 
         // visit and print the methods names
         new MethodVisitor().visit(cu, null);
     }
 
     /**
-     * Simple visitor implementation for visiting MethodDeclaration nodes. 
+     * Simple visitor implementation for visiting MethodDeclaration nodes.
      */
-    private static class MethodVisitor extends VoidVisitorAdapter {
-
+    private static class MethodVisitor extends VoidVisitorAdapter<Void> {
         @Override
-        public void visit(MethodDeclaration n, Object arg) {
-            // here you can access the attributes of the method.
-            // this method will be called for all methods in this 
-            // CompilationUnit, including inner class methods
+        public void visit(MethodDeclaration n, Void arg) {
+            /* here you can access the attributes of the method.
+             this method will be called for all methods in this 
+             CompilationUnit, including inner class methods */
             System.out.println(n.getName());
             super.visit(n, arg);
         }
@@ -73,39 +51,27 @@ public class MethodPrinter {
 public class MethodChanger {
 
     public static void main(String[] args) throws Exception {
-        // creates an input stream for the file to be parsed
-        FileInputStream in = new FileInputStream("test.java");
-
-        CompilationUnit cu;
-        try {
-            // parse the file
-            cu = JavaParser.parse(in);
-        } finally {
-            in.close();
-        }
+        // parse a file
+        CompilationUnit cu = JavaParser.parse(new File("test.java"));
 
         // visit and change the methods names and parameters
         new MethodChangerVisitor().visit(cu, null);
 
         // prints the changed compilation unit
-        System.out.println(cu.toString());
+        System.out.println(cu);
     }
 
     /**
      * Simple visitor implementation for visiting MethodDeclaration nodes.
      */
-    private static class MethodChangerVisitor extends VoidVisitorAdapter {
-
+    private static class MethodChangerVisitor extends VoidVisitorAdapter<Void> {
         @Override
-        public void visit(MethodDeclaration n, Object arg) {
+        public void visit(MethodDeclaration n, Void arg) {
             // change the name of the method to upper case
-            n.setName(n.getName().toUpperCase());
+            n.setName(n.getNameAsString().toUpperCase());
 
-            // create the new parameter
-            Parameter newArg = ASTHelper.createParameter(ASTHelper.INT_TYPE, "value");
-
-            // add the parameter to the method
-            ASTHelper.addParameter(n, newArg);
+            // add a new parameter to the method
+            n.addParameter("int", "value");
         }
     }
 }
@@ -117,14 +83,9 @@ public class MethodChanger {
     public static void main(String[] args) throws Exception {
         // creates an input stream for the file to be parsed
         FileInputStream in = new FileInputStream("test.java");
-
-        CompilationUnit cu;
-        try {
-            // parse the file
-            cu = JavaParser.parse(in);
-        } finally {
-            in.close();
-        }
+        
+        // parse the file
+        CompilationUnit cu = JavaParser.parse(in);
 
         // change the methods names and parameters
         changeMethods(cu);
@@ -134,10 +95,12 @@ public class MethodChanger {
     }
 
     private static void changeMethods(CompilationUnit cu) {
-        List<TypeDeclaration> types = cu.getTypes();
-        for (TypeDeclaration type : types) {
-            List<BodyDeclaration> members = type.getMembers();
-            for (BodyDeclaration member : members) {
+        // Go through all the types in the file
+        NodeList<TypeDeclaration<?>> types = cu.getTypes();
+        for (TypeDeclaration<?> type : types) {
+            // Go through all fields, methods, etc. in this type
+            NodeList<BodyDeclaration<?>> members = type.getMembers();
+            for (BodyDeclaration<?> member : members) {
                 if (member instanceof MethodDeclaration) {
                     MethodDeclaration method = (MethodDeclaration) member;
                     changeMethod(method);
@@ -148,17 +111,20 @@ public class MethodChanger {
 
     private static void changeMethod(MethodDeclaration n) {
         // change the name of the method to upper case
-        n.setName(n.getName().toUpperCase());
+        n.setName(n.getNameAsString().toUpperCase());
 
         // create the new parameter
-        Parameter newArg = ASTHelper.createParameter(ASTHelper.INT_TYPE, "value");
-
-        // add the parameter to the method
-        ASTHelper.addParameter(n, newArg);
+        n.addParameter(INT_TYPE, "value");
     }
 }
 ```
 ### Creating a CompilationUnit from scratch
+JavaParser has two main approaches for constructing nodes:
+- Use the constructors of the node you want,
+then use the setters if you need to change more,
+then set or add your new node to an existing node.
+- Take an existing node and use one of the builder methods on it.
+ This is often a more efficient approach.
 ```java
 public class ClassCreator {
 
@@ -176,21 +142,31 @@ public class ClassCreator {
     private static CompilationUnit createCU() {
         CompilationUnit cu = new CompilationUnit();
         // set the package
-        cu.setPackage(new PackageDeclaration(ASTHelper.createNameExpr("java.parser.test")));
+        cu.setPackage(new PackageDeclaration(Name.parse("java.parser.test")));
+
+        // or a shortcut
+        cu.setPackage("java.parser.test");
 
         // create the type declaration 
-        ClassOrInterfaceDeclaration type = new ClassOrInterfaceDeclaration(ModifierSet.PUBLIC, false, "GeneratedClass");
-        ASTHelper.addTypeDeclaration(cu, type);
+        ClassOrInterfaceDeclaration type = cu.addClass("GeneratedClass");
 
         // create a method
-        MethodDeclaration method = new MethodDeclaration(ModifierSet.PUBLIC, ASTHelper.VOID_TYPE, "main");
-        method.setModifiers(ModifierSet.addModifier(method.getModifiers(), ModifierSet.STATIC));
-        ASTHelper.addMember(type, method);
+        EnumSet<Modifier> modifiers = EnumSet.of(Modifier.PUBLIC);
+        MethodDeclaration method = new MethodDeclaration(modifiers, VOID_TYPE, "main");
+        modifiers.add(Modifier.STATIC);
+        method.setModifiers(modifiers);
+        type.addMember(method);
+        
+        // or a shortcut
+        MethodDeclaration main2 = type.addMethod("main2", Modifier.PUBLIC, Modifier.STATIC);
 
         // add a parameter to the method
-        Parameter param = ASTHelper.createParameter(ASTHelper.createReferenceType("String", 0), "args");
+        Parameter param = new Parameter(new ClassOrInterfaceType("String"), "args");
         param.setVarArgs(true);
-        ASTHelper.addParameter(method, param);
+        method.addParameter(param);
+        
+        // or a shortcut
+        main2.addAndGetParameter(String.class, "args").setVarArgs(true);
 
         // add a body to the method
         BlockStmt block = new BlockStmt();
@@ -200,117 +176,48 @@ public class ClassCreator {
         NameExpr clazz = new NameExpr("System");
         FieldAccessExpr field = new FieldAccessExpr(clazz, "out");
         MethodCallExpr call = new MethodCallExpr(field, "println");
-        ASTHelper.addArgument(call, new StringLiteralExpr("Hello World!"));
-        ASTHelper.addStmt(block, call);
+        call.addArgument(new StringLiteralExpr("Hello World!"));
+        block.addStatement(call);
 
         return cu;
     }
 }
 ```
 ### Remove / Delete Node from AST
-Task is delete a=20 from here:
+We're trying to delete a=20 from this class:
 ```java
-    class D {
-
-        public int foo(int e) {
-            int a = 20;
-        }
-    }
-```
-How to do:
-```java
-    class MyVisitor extends ModifierVisitorAdapter
-    {
-        @Override
-        public Node visit(VariableDeclarator declarator, Object args)
-        {
-            if (declarator.getId().getName().equals("a") && declarator.getInit().toString().equals("20"))
-            {
-                return null;
-            }
-            return declarator;
-        }
-    }
-```
-In result you'll receive this:
-```java
-    class D {
-
-        public int foo(int e) {
-            int ;
-        }
-    }
-```
-To avoid empty "int ;" the actions are bit harder - you have to start visits from Parent of Declarator and of parent of parent of Declarator ... The magic comand here is 
-     `super.visit(declarationExpr, args); `
-It means that visitor will go to inners Nodes
-
-all code:
-```java
-public class GitHubTest {
-
-    public static void main(String...args) throws Exception {
-
-        FileInputStream file1 = new FileInputStream("forGitHubTest.java");
-        CompilationUnit cu = getCompilationUnit(file1);
-        String result = cu.toString();
-        new MyVisitor().visit(cu, null);
-        System.out.println(cu.toString());
-
-    }
-
-    public static CompilationUnit getCompilationUnit(InputStream in) {
-        try {
-            CompilationUnit cu;
-            try {
-                // parse the file
-                cu = JavaParser.parse(in);
-                return cu;
-            } finally {
-                in.close();
-            }
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-        return null;
+public class D {
+    public void foo(int e) {
+        int a = 20;
     }
 }
-
-class MyVisitor extends ModifierVisitorAdapter
-{
-
+```
+This can be done with a ModifierVisitorAdapter:
+```java
+class MyVisitor extends ModifierVisitorAdapter<Void> {
     @Override
-    public Node visit (ExpressionStmt stmt, Object args)
-    {
-        super.visit(stmt,args);
-        if (stmt.getExpression()==null)
-        {
-            return null;
-        }
-        return stmt;
-    }
-
-    @Override
-    public Node visit (VariableDeclarationExpr declarationExpr, Object args)
-    {
-        super.visit(declarationExpr, args);
-
-        if (declarationExpr.getVars().isEmpty()) {
-            return null;
-        }
-
-        return declarationExpr;
-    }
-
-    @Override
-    public Node visit(VariableDeclarator declarator, Object args)
-    {
-        if (declarator.getId().getName().equals("a") && declarator.getInit().toString().equals("20"))
-        {
-            return null;
+    public Node visit(VariableDeclarator declarator, Void args) {
+        if (declarator.getNameAsString().equals("a")
+                // the initializer is optional, first check if there is one
+                && declarator.getInitializer().isPresent()) {
+            Expression expression = declarator.getInitializer().get();
+            // We're looking for a literal integer.
+            if (expression instanceof IntegerLiteralExpr) {
+                // We found one. Is it literal integer 20?
+                if (((IntegerLiteralExpr) expression).getValue().equals("20")) {
+                    // Returning null means "remove this VariableDeclarator"
+                    return null;
+                }
+            }
         }
         return declarator;
     }
-
+}
+```
+In result you'll receive this:
+```java
+public class D {
+    public void foo(int e) {
+    }
 }
 ```
