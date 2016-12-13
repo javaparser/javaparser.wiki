@@ -1,16 +1,8 @@
+The main goals for the future are...
+
+- Implement lexical preservation, or in other words: make it possible to output java files with the formatting of the input java files.
+
 Originally Proposed in this [Issue](https://github.com/javaparser/javaparser/issues/115) 
-
-Here is what I propose:
-
-- Add problem reporting mechanism
-  - Introduce a Location object (source path + Position, comparable)
-  - Introduce a Problem object (comparable based on Location)
-  - Introduce a Reporter interface and an implementation that creates and stores problems
-  - Make ParserException have a list of problems
-
-- Make JavaParser a state-full object
-  - Give access to the (exception-free) reporting mechanism
-  - Keep static helpers that throw ParseException
 
 - Introduce NoopVoidVisitor and NoopGenericVisitor
 
@@ -30,12 +22,6 @@ Here is what I propose:
   - Adapt the grammar to use the new constructors
     (All this is similar to what I've done in grammar-work)
 
-- AST consistency consolidation
-  - Remove MultiTypeParameter in favor of UnionType – #111 
-  - Introduce ArrayType – #112 
-  - Change {Method&Constructor}Declaration.throws to be ClassOrInterfaceType
-
 - Grammar enhancements
   - No conditionals as left-hand side of assignements – #109 
-  - Type annotations fixes – #107 
 
