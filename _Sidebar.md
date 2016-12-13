@@ -4,6 +4,7 @@
 * [[Comments (Features)]]
 * [[Comments (Attribution)]]
 * [[Roadmap]]
+* [[Migration Guide]]
 * [[FAQ]]
 
 ####Contributor Help
