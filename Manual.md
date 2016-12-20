@@ -172,7 +172,7 @@ public class ClassCreator {
         BlockStmt block = new BlockStmt();
         method.setBody(block);
 
-        // add a statement do the method body
+        // add a statement to the method body
         NameExpr clazz = new NameExpr("System");
         FieldAccessExpr field = new FieldAccessExpr(clazz, "out");
         MethodCallExpr call = new MethodCallExpr(field, "println");
@@ -192,9 +192,9 @@ public class D {
     }
 }
 ```
-This can be done with a ModifierVisitorAdapter:
+This can be done with a ModifierVisitor:
 ```java
-class MyVisitor extends ModifierVisitorAdapter<Void> {
+class MyVisitor extends ModifierVisitor<Void> {
     @Override
     public Node visit(VariableDeclarator declarator, Void args) {
         if (declarator.getNameAsString().equals("a")
@@ -221,3 +221,8 @@ public class D {
     }
 }
 ```
+Note that not just the `VariableDeclarator` is gone.
+The VariableDeclarationExpr around it is gone too,
+you can see this because there is no single, lost semi-colon in the block.
+This is because the ModifierVisitor has some logic built in that cleans up nodes
+that are broken because you deleted some sub-part of it.
