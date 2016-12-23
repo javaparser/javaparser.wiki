@@ -19,6 +19,7 @@ The suggested way to instantiate a node is...
  * if not, the default constructor.
 ... and use the setters to finish setting up your new node.
 Note that the setters return "this", so you can chain them.
+ * alternatively, you can use the JavaParser.parse methods to quickly construct a partial Node from a snippet of code.
 
 The new API
 -----------
