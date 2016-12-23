@@ -79,18 +79,6 @@ TypeArguments was a bit of an odd type, a list that stored an extra field.
 It has been mostly merged into the nodes that have type arguments,
 so the data you're looking for is not far away.
 
-ImportDeclaration
------------------
-ImportDeclaration has been split up into its four types:
-
-* SingleTypeImportDeclaration
-* TypeImportOnDemandDeclaration
-* SingleStaticImportDeclaration
-* StaticImportOnDemandDeclaration
-
-This gives you more specific data for each of these.
-It's no longer possible to visit ImportDeclaration, you will have to visit all four of these.
- 
 Nulls
 -----
 We now deal very strictly with nulls:
@@ -99,7 +87,6 @@ We now deal very strictly with nulls:
  * Any method that does not return Optional never returns null.
  * Any parameter that takes nulls still does.
  * Any parameter that does not take nulls will throw an AssertionError when you pass it a null.
- 
 
 NodeList
 --------
