@@ -21,12 +21,24 @@ The suggested way to instantiate a node is...
 Note that the setters return "this", so you can chain them.
  * alternatively, you can use the JavaParser.parse methods to quickly construct a partial Node from a snippet of code.
 
-The new API
------------
+# The new API
 The API has been thoroughly cleaned up.
+
+## The quick API
+
 The most straightforward API is to use the static methods on JavaParser.
 We have attempted to simplify exception handling, so that any problems are reported with an unchecked ParseProblemException.
 All of the static methods are shortcuts to the full API, which you get when you instantiate JavaParser.
+
+## The full API
+
+When you want to have full flexibility and a little speed up,
+use the full API, which means calling "parse" on an *isntance* of `JavaParser`.
+This API does not throw exceptions,
+it will collect all encountered problems in a list.
+For 3.0.0, this list will often contain only a single problem,
+but in the future the parser will be able to recover from a parse problem to report multiple parse problem.
+
 ```java
 ParserConfiguration configuration = new ParserConfiguration();
 JavaParser parser = new JavaParser(configuration);
@@ -78,6 +90,7 @@ TypeArguments
 -------------
 TypeArguments was a bit of an odd type, a list that stored an extra field.
 It has been mostly merged into the nodes that have type arguments,
+using the interface `NodeWithTypeArguments`,
 so the data you're looking for is not far away.
 
 Nulls
