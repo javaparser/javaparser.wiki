@@ -15,8 +15,8 @@ To help reuse, most of them are methods on interface called "NodeWith..."
 The suggested way to instantiate a node is...
  
  * with a builder method on the parent (like `CompilationUnit#addClass(String name)`)
- * if not, with a specific constructor for your case (like `ThrowStmt(Expression expression)`)
- * if not, the default constructor.
+ * if that doesn't exist, with a specific constructor for your case (like `ThrowStmt(Expression expression)`)
+ * if that doesn't exist, the default constructor.
 ... and use the setters to finish setting up your new node.
 Note that the setters return "this", so you can chain them.
  * alternatively, you can use the JavaParser.parse methods to quickly construct a partial Node from a snippet of code.
