@@ -33,7 +33,7 @@ All of the static methods are shortcuts to the full API, which you get when you 
 ## The full API
 
 When you want to have full flexibility and a little speed up,
-use the full API, which means calling "parse" on an *isntance* of `JavaParser`.
+use the full API, which means calling "parse" on an *instance* of `JavaParser`.
 This API does not throw exceptions,
 it will collect all encountered problems in a list.
 For 3.0.0, this list will often contain only a single problem,
