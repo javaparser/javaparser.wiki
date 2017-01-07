@@ -65,8 +65,9 @@ Repeatedly parsing with a single instance should perform better.
 Array support changes
 ---------------------
 Probably the biggest change is in how we support arrays.
-Where previously arrays were indicates by an inconspicuous integer telling you how many brackets there were,
+Where previously arrays were indicated by an inconspicuous integer telling you how many brackets there were,
 they are now in your face: every type that can have array dimensions may now be nested in `ArrayType`.
+
 You will notice that for a declaration like `int a;`, there is no more getType().
 This has moved to the VariableDeclarator for `a`.
 Why? Because in `int a[], b;` the types of a and b are different: a = ArrayType(int) and b = int.
