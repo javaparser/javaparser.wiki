@@ -1,15 +1,6 @@
-Migration from 2.5.1 to 3.0.0
-==========
+# Migration from 2.5.1 to 3.0.0
 
-ASTHelper
----------
-The ASTHelper class has been removed.
-They are now among the many "builder" methods that can be found in the nodes themselves.
-Example: if you are looking for `ASTHelper.addStmt(BlockStmt block, Expression expr)`,
-you should look in `BlockStmt#addStatement(Expression expr)`.
-
-Instantiating nodes
--------------------
+## Instantiating nodes
 Many methods have been added that help with building AST nodes.
 To help reuse, most of them are methods on interface called "NodeWith..."
 The suggested way to instantiate a node is...
@@ -21,16 +12,16 @@ The suggested way to instantiate a node is...
 Note that the setters return "this", so you can chain them.
  * alternatively, you can use the JavaParser.parse methods to quickly construct a partial Node from a snippet of code.
 
-# The new API
+## The new API
 The API has been thoroughly cleaned up.
 
-## The quick API
+### The quick API
 
 The most straightforward API is to use the static methods on JavaParser.
 We have attempted to simplify exception handling, so that any problems are reported with an unchecked ParseProblemException.
 All of the static methods are shortcuts to the full API, which you get when you instantiate JavaParser.
 
-## The full API
+### The full API
 
 When you want to have full flexibility and a little speed up,
 use the full API, which means calling "parse" on an *instance* of `JavaParser`.
@@ -62,8 +53,17 @@ if (parseResult.getTokens().isPresent()) {
 ```
 Repeatedly parsing with a single instance should perform better.
 
-Array support changes
----------------------
+### ASTHelper
+The ASTHelper class has been removed.
+Its methods are now among the many "builder" methods that can be found in the nodes themselves.
+Example: if you are looking for `ASTHelper.addStmt(BlockStmt block, Expression expr)`,
+you should look in `BlockStmt#addStatement(Expression expr)`.
+
+### InstanceParser
+This class has been removed.
+Simply create an instance of JavaParser for the same effect: `new JavaParser()`
+
+## Array support changes
 Probably the biggest change is in how we support arrays.
 Where previously arrays were indicated by an inconspicuous integer telling you how many brackets there were,
 they are now in your face: every type that can have array dimensions may now be nested in `ArrayType`.
@@ -76,26 +76,22 @@ This will unfortunately make dealing with types a bit more complex,
 but we gain correctness (no more forgetting about that integer that indicates that there is a bracket pair in `int a()[] {}` )
 and a more consistent API.
 
-ReferenceType
--------------
+## ReferenceType
 Where 2.5.1 created a reference type by instantiating "ReferenceType", then setting the type to refer to,
 this has now been simplified by simply making all reference types (ClassOrInterfaceType etc.) inherit from ReferenceType.
 No need for this indirection anymore.
 
-(User) Data
-----------------
+## (User) Data
 The Node#data field has become more structured.
 We copied it from Wicket, including their Javadoc, so it should be clear :-)
 
-TypeArguments
--------------
+## TypeArguments
 TypeArguments was a bit of an odd type, a list that stored an extra field.
 It has been mostly merged into the nodes that have type arguments,
 using the interface `NodeWithTypeArguments`,
 so the data you're looking for is not far away.
 
-Nulls
------
+## Nulls
 We now deal very strictly with nulls:
  
  * Any method that used to return nulls now returns an Optional.
@@ -103,20 +99,17 @@ We now deal very strictly with nulls:
  * Any parameter that takes nulls still does.
  * Any parameter that does not take nulls will throw an AssertionError when you pass it a null.
 
-NodeList
---------
+## NodeList
 To avoid some issues with setting the parents of nodes,
 we have introduced NodeList.
 It behaves like a Java List, but takes care of setting the parent of nodes that you add.
 
-DumpVisitor
------------
+## DumpVisitor
 DumpVisitor has been upgraded to "PrettyPrinterVisitor."
 It has its own package and some support classes now.
 PrettyPrinter is the suggested class to use to access it.
 
-Names in the AST
-----------------
+## Names in the AST
 Everything that has a name now uses SimpleName or Name.
 This makes names first class citizens in the AST.
 To reduce noise, you can find many shortcuts that use Strings.
@@ -125,22 +118,18 @@ return the node as a clean string, without comments or whitespace.
 (Remember that toString() uses the pretty printer and should not
 be used in comparisons etc.)
 
-Node naming
------------
+## Node naming
 Many nodes and fields have been renamed for consistency.
 
-Observables
------------
+## Observables
 All nodes can be observed now,
 which makes it easier to build tools that need to track changes that
 are made to the AST.
 
-Empty....
----------
+## Empty....
 We are slowly phasing out "Empty..." nodes,
 since these are just placeholders for meaningless constructs, mostly stray semi-colons.
 
-VariableDeclaratorId
---------------------
+## VariableDeclaratorId
 VariableDeclaratorId became a wrapper for a SimpleName when we moved array information around,
 so from now on we're using `SimpleName name` instead of `VariableDeclaratorId id`
