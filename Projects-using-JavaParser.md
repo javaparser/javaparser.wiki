@@ -17,6 +17,8 @@ Thanks for your support!
 
 * [java-symbol-solver](https://github.com/ftomassetti/java-symbol-solver) - @ftomassetti's project
 
+* [GRIP computer vision engine](http://wpiroboticsprojects.github.io/GRIP/)
+
 # Users of 1.0.11 and below
 
 * [java-method-beautifier](https://bitbucket.org/bernieschulenburg/java-method-beautifier)
