@@ -142,17 +142,17 @@ public class ClassCreator {
     private static CompilationUnit createCU() {
         CompilationUnit cu = new CompilationUnit();
         // set the package
-        cu.setPackage(new PackageDeclaration(Name.parse("java.parser.test")));
+        cu.setPackageDeclaration(new PackageDeclaration(Name.parse("java.parser.test")));
 
         // or a shortcut
-        cu.setPackage("java.parser.test");
+        cu.setPackageDeclaration("java.parser.test");
 
         // create the type declaration 
         ClassOrInterfaceDeclaration type = cu.addClass("GeneratedClass");
 
         // create a method
         EnumSet<Modifier> modifiers = EnumSet.of(Modifier.PUBLIC);
-        MethodDeclaration method = new MethodDeclaration(modifiers, VOID_TYPE, "main");
+        MethodDeclaration method = new MethodDeclaration(modifiers, new VoidType(), "main");
         modifiers.add(Modifier.STATIC);
         method.setModifiers(modifiers);
         type.addMember(method);
@@ -172,7 +172,7 @@ public class ClassCreator {
         BlockStmt block = new BlockStmt();
         method.setBody(block);
 
-        // add a statement to the method body
+        // add a statement do the method body
         NameExpr clazz = new NameExpr("System");
         FieldAccessExpr field = new FieldAccessExpr(clazz, "out");
         MethodCallExpr call = new MethodCallExpr(field, "println");
