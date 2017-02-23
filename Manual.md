@@ -83,7 +83,7 @@ public class MethodChanger {
     public static void main(String[] args) throws Exception {
         // creates an input stream for the file to be parsed
         FileInputStream in = new FileInputStream("test.java");
-        
+
         // parse the file
         CompilationUnit cu = JavaParser.parse(in);
 
@@ -114,7 +114,7 @@ public class MethodChanger {
         n.setName(n.getNameAsString().toUpperCase());
 
         // create the new parameter
-        n.addParameter(INT_TYPE, "value");
+        n.addParameter(intType(), "value");
     }
 }
 ```
@@ -194,7 +194,7 @@ public class D {
 ```
 This can be done with a ModifierVisitorAdapter:
 ```java
-class MyVisitor extends ModifierVisitorAdapter<Void> {
+class MyVisitor extends ModifierVisitor<Void> {
     @Override
     public Node visit(VariableDeclarator declarator, Void args) {
         if (declarator.getNameAsString().equals("a")
