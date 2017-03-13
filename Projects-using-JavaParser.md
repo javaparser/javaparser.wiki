@@ -4,6 +4,8 @@ Thanks for your support!
 
 # Users of 3.0.0 and upwards
 
+* [VoltProcTools](https://github.com/cfogelberg/vpt)
+
 # Users of 2.0.0 and upwards
 
 * [Coati source explorer](https://www.coati.io/)
