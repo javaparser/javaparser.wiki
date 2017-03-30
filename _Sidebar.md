@@ -1,4 +1,4 @@
-####User Help
+#### User Help
 * [[Home]]
 * [[Manual]]
 * [[Comments (Features)]]
@@ -7,14 +7,13 @@
 * [[Migration Guide]]
 * [[FAQ]]
 
-####Contributor Help
+#### Contributor Help
 * [[Coding Guidelines]]
 
-####Committer Help
+#### Committer Help
 * [[Releases]]
 * [[Testing]]
 
-###Notes About the Project
+### Notes About the Project
 * [[Projects using JavaParser]]
 * [[Grammar Evolution History]]
- 
