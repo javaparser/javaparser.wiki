@@ -8,6 +8,8 @@ Thanks for your support!
 
 * [Primitive.io](http://primitive.io/)
 
+* [JavaSymbolSolver](https://github.com/javaparser/javasymbolsolver) - @ftomassetti's project
+
 # Users of 2.0.0 and upwards
 
 * [Sourcetrail](https://www.sourcetrail.com/) (previously "coati")
@@ -18,8 +20,6 @@ Thanks for your support!
 * [Koan Annotations](https://github.com/SmiddyPence/koan-annotations) – Moved to JavaParser 2.0.0 on the 14/01/2015. (last-updated: Feb 23, 2015) – @SmiddyPence's project
 
 * [JavaBuilder](https://github.com/dorkbox/JavaBuilder) 
-
-* [java-symbol-solver](https://github.com/ftomassetti/java-symbol-solver) - @ftomassetti's project
 
 * [GRIP computer vision engine](http://wpiroboticsprojects.github.io/GRIP/)
 
