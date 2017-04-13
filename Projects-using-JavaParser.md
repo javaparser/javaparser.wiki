@@ -6,6 +6,8 @@ Thanks for your support!
 
 * [VoltProcTools](https://github.com/cfogelberg/vpt)
 
+* [Primitive.io](http://primitive.io/)
+
 # Users of 2.0.0 and upwards
 
 * [Coati source explorer](https://www.coati.io/)
