@@ -10,7 +10,7 @@ Thanks for your support!
 
 # Users of 2.0.0 and upwards
 
-* [Coati source explorer](https://www.coati.io/)
+* [Sourcetrail](https://www.sourcetrail.com/) (previously "coati")
 * [Vim-JavaComplete2](https://github.com/artur-shaik/vim-javacomplete2) - @artur-shaik's project
 
 * [Codeline Enforcer](https://github.com/talios/codeline-enforcer-rule)
