@@ -33,7 +33,7 @@ Thanks for your support!
 
 * [Gradle Harmcrest Plugin](https://github.com/signed/gradle-hamcrest-plugin)
 
-*[ Write It Once](Can't find web site - http://mvnrepository.com/artifact/org.simart/write-it-once-source/0.6.5)
+* [Write It Once](Can't find web site - http://mvnrepository.com/artifact/org.simart/write-it-once-source/0.6.5)
 
 * [Maven Sonar-Ignore Plugin](https://dev.shadowhunt.de/sonarignore-maven-plugin/)
 
