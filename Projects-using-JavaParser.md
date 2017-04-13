@@ -85,6 +85,6 @@ plugin
 
 * [Japid](https://github.com/branaway/Japid)
 
-* [Wikbook](https://code.google.com/p/wikbook)
+* [Wikbook](https://github.com/exoplatform/wikbook)
 
 * [qipki-site-maven-plugin](https://github.com/eskatos/qipki)
