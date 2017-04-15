@@ -1,5 +1,8 @@
 # Manual
 
+These are just a few interesting snippets.
+For a manual, try [the book.](https://leanpub.com/javaparservisited)
+
 ### Printing the CompilationUnit to System output
 ```java
 public class CuPrinter {
