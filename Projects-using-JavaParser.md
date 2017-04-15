@@ -10,12 +10,12 @@ Thanks for your support!
 
 * [JavaSymbolSolver](https://github.com/javaparser/javasymbolsolver) - @ftomassetti's project
 
+* [Codeline Enforcer](https://github.com/talios/codeline-enforcer-rule)
+
 # Users of 2.0.0 and upwards
 
 * [Sourcetrail](https://www.sourcetrail.com/) (previously "coati")
 * [Vim-JavaComplete2](https://github.com/artur-shaik/vim-javacomplete2) - @artur-shaik's project
-
-* [Codeline Enforcer](https://github.com/talios/codeline-enforcer-rule)
 
 * [Koan Annotations](https://github.com/SmiddyPence/koan-annotations) – Moved to JavaParser 2.0.0 on the 14/01/2015. (last-updated: Feb 23, 2015) – @SmiddyPence's project
 
