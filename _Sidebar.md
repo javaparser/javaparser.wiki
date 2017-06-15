@@ -9,6 +9,7 @@
 
 #### Contributor Help
 * [[Coding Guidelines]]
+* [[Eclipse Project Setup Guide]]
 
 #### Committer Help
 * [[Releases]]
