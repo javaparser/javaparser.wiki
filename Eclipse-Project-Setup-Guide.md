@@ -115,7 +115,8 @@ the following steps in Eclipse:
 2. In the main panel, ensure the `Source` tab is selected. Press
    `Add Folder`. Expand `target->generated-sources` and select `javacc`. **DO NOT** deselect
    any other selected directories. Press `OK`.
-3. Press `Apply` and `OK`. All errors should be resolved.
+3. Press `Apply` and `OK`. All errors should be resolved. If errors still exists after a minute
+   or so, try re-building project.
 
 ## Add Core Project JAR to Test Project Build Path
 
