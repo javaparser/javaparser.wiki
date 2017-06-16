@@ -65,12 +65,16 @@ To clone the project into Eclipse, execute the following steps in Eclipse:
 4. Go to your forked repository's main page on GitHub. Press the down arrow on the green button
    that says `Clone or download`. Copy the web URL to your clipboard. The URL is of the
    form `https://github.com/<your-profile-name>/javaparser`. In Eclipse, paste this
-   URL in the `URI` text field the and press `Next`.
-5. In the **Branch Selection** prompt, leave both branches selected and press `Next`.
-6. In the **Local Destination** prompt, select the directory where you'd like to download
+   URL in the `URI` text field, and the `Host` and `Repository Path` fields will be
+   populated automatically.
+5. Fill in the **Authentication** panel with your profile credentials to prevent Eclipse
+   from re-prompting you later for those same credentials to make repository updates.
+6. Press `Next`.
+7. In the **Branch Selection** prompt, leave both branches selected and press `Next`.
+8. In the **Local Destination** prompt, select the directory where you'd like to download
    the project to. Ideally, this should be your Eclipse workspace directory. The path
    should be: `<path to workspace>/javaparser`. Leave all other options untouched.
-7. Congratulations! You've cloned the project and it exists as a repository in Eclipse.
+9. Congratulations! You've cloned the project and it exists as a repository in Eclipse.
 
 ## Compile Sources
 
@@ -159,4 +163,3 @@ We'll create a pull request in the following steps. **Please note that you shoul
    will be shown upon reviewing your request.
 4. Press the green `Create pull request` button to finalize your request. 
 5. Congratulations! You did it! :+1:
-
