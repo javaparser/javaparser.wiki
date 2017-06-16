@@ -112,7 +112,7 @@ the following steps in Eclipse:
 
 1. Right-click the `javaparser-core` project. In the context menu, select 
    `Build Path->Configure Build Path`.
-2. In the panel entitled `Java Build Path`, ensure the `Source` tab is selected. Press
+2. In the main panel, ensure the `Source` tab is selected. Press
    `Add Folder`. Expand `target->generated-sources` and select `javacc`. **DO NOT** deselect
    any other selected directories. Press `OK`.
 3. Press `Apply` and `OK`. All errors should be resolved.
@@ -168,4 +168,3 @@ We'll create a pull request in the following steps. **Please note that you shoul
    will be shown upon reviewing your request.
 4. Press the green `Create pull request` button to finalize your request. 
 5. Congratulations! You did it! :+1:
-
