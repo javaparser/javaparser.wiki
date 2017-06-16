@@ -115,8 +115,7 @@ the following steps in Eclipse:
 2. In the main panel, ensure the `Source` tab is selected. Press
    `Add Folder`. Expand `target->generated-sources` and select `javacc`. **DO NOT** deselect
    any other selected directories. Press `OK`.
-3. Press `Apply` and `OK`. All errors should be resolved. If errors still exist after a minute
-   or so, try re-building project.
+3. Press `Apply` and `OK`. **Clean and Build your workspace**. All errors should be resolved.
 
 ## Add Core Project JAR to Test Project Build Path
 
@@ -126,7 +125,7 @@ To add libraries needed for the test cases to run, execute the following steps i
    `Build Path->Add External Archives`. 
 2. Navigate to the `javaparser-core/target` directory and select 
    `javaparser-core-X.Y.Z-SNAPSHOT.jar`.
-3. You should now be able run any JUnit test class. Try one!
+3. **Clean and Build your workspace**. You should now be able run any JUnit test class. Try one!
 
 ## Make a Contribution
 
