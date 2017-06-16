@@ -26,10 +26,10 @@ likely depend on the required entries to be included in the PATH variable as men
 * EGit (Git Integration for Eclipse)
 * m2e (Maven support for Eclipse)
 * m2e-connector for maven-dependency-plugin
-* m2e javacc connector - [Update site](http://objectledge.github.com/maven-extensions/connectors/updates/milestones)
 
 You may find these plugins helpful as well, but aren't required:
 
+* m2e javacc connector - [Update site](http://objectledge.github.com/maven-extensions/connectors/updates/milestones)
 * Maven SCM Handler for EGit (Support for Maven SCM commands)
 * GitHub Mylyn Connector (Viewing Issues, Pull Requests, etc.)
 * JavaCC Eclipse (Support for JavaCC files)
@@ -168,3 +168,4 @@ We'll create a pull request in the following steps. **Please note that you shoul
    will be shown upon reviewing your request.
 4. Press the green `Create pull request` button to finalize your request. 
 5. Congratulations! You did it! :+1:
+
