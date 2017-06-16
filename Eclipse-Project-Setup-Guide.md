@@ -23,18 +23,19 @@ before proceeding to the next section. You can check if they're already installe
 selecting the `Help->Installation Details` menu item in the IDE menu bar. These plugins 
 likely depend on the required entries to be included in the PATH variable as mentioned above.
 
-	- m2e (Maven support for Eclipse)
-	- m2e-connector for maven-dependency-plugin	
-	- EGit (Git Integration for Eclipse)
+* EGit (Git Integration for Eclipse)
+* m2e (Maven support for Eclipse)
+* m2e-connector for maven-dependency-plugin
+* m2e javacc connector - [Update site](http://objectledge.github.com/maven-extensions/connectors/updates/milestones)
 
 You may find these plugins helpful as well, but aren't required:
 
-	- Maven SCM Handler for EGit (Support for Maven SCM commands)
-	- GitHub Mylyn Connector (Viewing Issues, Pull Requests, etc.)
-	- JavaCC Eclipse (Support for JavaCC files)
-	- SF JavaCC Eclipse Plugin-in Feature (Support for JavaCC files)
-	- JBehave Eclipse (Support for JBehave tests)
-	- JBehave Editor (Support for JBehave tests)
+* Maven SCM Handler for EGit (Support for Maven SCM commands)
+* GitHub Mylyn Connector (Viewing Issues, Pull Requests, etc.)
+* JavaCC Eclipse (Support for JavaCC files)
+* SF JavaCC Eclipse Plugin-in Feature (Support for JavaCC files)
+* JBehave Eclipse (Support for JBehave tests)
+* JBehave Editor (Support for JBehave tests)
 
 ## Coding Styling Guidelines
 
@@ -95,8 +96,10 @@ To import the project into Eclipse, execute the following steps in Eclipse:
 1. Select the `File->Import` menu item in the IDE menu bar. Type `maven` in the filter
    text field and select the `Existing Maven Projects` option.
 2. In the **Select Project** prompt, click the `Browse` button and navigate to the root
-   folder of the `javaparser-core` project. Press `OK`. Select the project POM file that 
-   appears in the text area. Press `Finish`.
+   folder of the `javaparser-core` project. Press `OK`. Ensure the POM file that appears
+   in the `Projects` text area is selected. Press `Finish`. **Note that** if you haven't
+   installed the `m2e connector for javacc-maven-plugin`, Eclipse will alert you of an
+   unresolved error. If so, you can still continue without problems for our purposes.
 3. In the `Package Explorer` view, the project should appear annotated with Maven, Java, 
    and Git Nature icons.
 4. Repeat steps 1-3 for the `javaparser-testing` project.
