@@ -84,10 +84,10 @@ To build the project (and prevent IDE errors in the next sections), execute the 
 steps:
 
 1. Open your OS command prompt and navigate to the root directory of the project.
-2. Type `mvn clean install`. The installation may take some time. Verify in the Maven
+2. Type `mvn javacc:javacc`.
+3. Type `mvn clean install`. The installation may take some time. Verify in the Maven
    results summary that the `javaparser-core` module built successfully. *Do not be concerned
    if the other module builds fail or are skipped for now.*
-3. Type `mvn javacc:javacc`.
 
 ## Import (Core & Test) Project
 
