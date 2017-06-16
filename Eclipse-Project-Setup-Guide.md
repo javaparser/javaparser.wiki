@@ -67,8 +67,9 @@ To clone the project into Eclipse, execute the following steps in Eclipse:
    form `https://github.com/<your-profile-name>/javaparser`. In Eclipse, paste this
    URL in the `URI` text field, and the `Host` and `Repository Path` fields will be
    populated automatically.
-5. Fill in the **Authentication** panel with your profile credentials to prevent Eclipse
-   from re-prompting you later for those same credentials to make repository updates.
+5. Fill in the **Authentication** panel with your profile credentials. Also check `Store 
+   in Secure Store` to prevent Eclipse from re-prompting you later for those same 
+   credentials to make repository updates.
 6. Press `Next`.
 7. In the **Branch Selection** prompt, leave both branches selected and press `Next`.
 8. In the **Local Destination** prompt, select the directory where you'd like to download
@@ -148,7 +149,7 @@ in Eclipse:
    right-click the `javaparser` repository, and in the context menu, select
    `Push Branch 'master'`.
 11. In the **Push to Branch** prompt, you should see the URL for your GitHub repository selected
-    for the `Remote` branch. Press `Next`. Note that in this step or the next, you may be prompted for your GitHub credentials. When prompted, make sure you select `Store in secured store` to prevent having to re-enter your credentials whenever you push something.
+    for the `Remote` branch. Press `Next`.
 12. Press `Finish` to complete the push. A window should appear confirming a successful push.
 13. Congratulations! One step to go!
 
