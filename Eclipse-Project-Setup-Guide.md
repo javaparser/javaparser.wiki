@@ -39,8 +39,8 @@ You may find these plugins helpful as well, but aren't required:
 
 ## Coding Styling Guidelines
 
-Please visit the code styling [guide](https://github.com/javaparser/javaparser/wiki/Coding-Guidelines) to set the formatting scheme for Eclipse. Be sure add a license header to each
-new file added to the project.
+Please visit the code styling [guide](https://github.com/javaparser/javaparser/wiki/Coding-Guidelines) 
+to set the formatting scheme for Eclipse. Be sure add a license header to each new file added to the project.
 
 ## Fork Project
 
@@ -119,7 +119,7 @@ the following steps in Eclipse:
 
 ## Clean and Build After Changes to Core Project
 
-Since `javaparser-core` is specified as a Maven dependency in the project POM file, it should 
+Since `javaparser-core` is specified as a Maven dependency in the test project's POM file, it should 
 already be listed under the `Maven Dependencies` directory of the `javaparser-testing` project. 
 However, you'll need to re-build `javaparser-testing` after making changes to the core project.
 I recommend applying the **Clean** option in Eclipse's Project menu.
@@ -156,7 +156,9 @@ in Eclipse:
 
 ## Creating a Pull Request
 
-We'll create a pull request in the following steps. **Please note that you should not create a pull request until you've actually made what you feel is a worthwhile contribution you'd like the maintainers to consider! Thank you.**
+We'll create a pull request in the following steps. **Please note that you should not create a pull 
+request until you've actually made what you feel is a worthwhile contribution you'd like the maintainers 
+to consider! Thank you.**
 
 1. Go to your repository's main page, and you'll see that you've made the latest commit.
 2. Press the `New pull request` button right above the latest commit message (next to
@@ -165,3 +167,4 @@ We'll create a pull request in the following steps. **Please note that you shoul
    will be shown upon reviewing your request.
 4. Press the green `Create pull request` button to finalize your request. 
 5. Congratulations! You did it! :+1:
+
