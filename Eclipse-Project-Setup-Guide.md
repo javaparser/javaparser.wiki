@@ -117,15 +117,12 @@ the following steps in Eclipse:
    any other selected directories. Press `OK`.
 3. Press `Apply` and `OK`. **Clean and Build your workspace**. All errors should be resolved.
 
-## Add Core Project JAR to Test Project Build Path
+## Clean and Build After Changes to Core Project
 
-To add libraries needed for the test cases to run, execute the following steps in Eclipse:
-
-1. Right-click the `javaparser-testing` project. In the context menu, select 
-   `Build Path->Add External Archives`. 
-2. Navigate to the `javaparser-core/target` directory and select 
-   `javaparser-core-X.Y.Z-SNAPSHOT.jar`.
-3. **Clean and Build your workspace**. You should now be able run any JUnit test class. Try one!
+Since 'javaparser-core' is specified as a Maven dependency in the project POM file, it should 
+already be listed under the 'Maven Dependencies' directory of the 'javaparser-testing' project. 
+However, you'll need to re-build 'javaparser-testing' after making changes to the core project.
+I recommend applying the **Clean** option in Eclipse's Project menu.
 
 ## Make a Contribution
 
