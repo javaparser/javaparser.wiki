@@ -119,9 +119,9 @@ the following steps in Eclipse:
 
 ## Clean and Build After Changes to Core Project
 
-Since 'javaparser-core' is specified as a Maven dependency in the project POM file, it should 
-already be listed under the 'Maven Dependencies' directory of the 'javaparser-testing' project. 
-However, you'll need to re-build 'javaparser-testing' after making changes to the core project.
+Since `javaparser-core` is specified as a Maven dependency in the project POM file, it should 
+already be listed under the `Maven Dependencies` directory of the `javaparser-testing` project. 
+However, you'll need to re-build `javaparser-testing` after making changes to the core project.
 I recommend applying the **Clean** option in Eclipse's Project menu.
 
 ## Make a Contribution
