@@ -12,6 +12,8 @@ Thanks for your support!
 
 * [Codeline Enforcer](https://github.com/talios/codeline-enforcer-rule)
 
+* [ModiTect](https://github.com/moditect/moditect/)
+
 # Users of 2.0.0 and upwards
 
 * [Sourcetrail](https://www.sourcetrail.com/) (previously "coati")
