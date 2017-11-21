@@ -34,7 +34,7 @@ In this case there is no element immediately following the orphan comment, there
 class A { }
 ```
 
-In this comment the is attributed to the class because it preceds it.
+In this comment the is attributed to the class because it precedes it.
 
 ```java
 // comment attributed to the var
