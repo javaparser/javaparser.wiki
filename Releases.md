@@ -32,10 +32,7 @@ $ mvn release:perform
 ```
 Maven will checkout the tag you just prepared before. It will build and deploy the project to Bintray.
 
-### Promote a release
-
-Outdated:
-To release the uploaded artifacts, open your favorite browser and go to https://oss.sonatype.org/. Sign in and close the corresponding repository. If the validation of the uploads is successful you're allowed to release them (promoting the artifacts to the public).
+On Bintray you can find a button to send the release to Maven Central.
 
 ### Something unclear?
 Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) in detail, because everything important is described in detail there.
