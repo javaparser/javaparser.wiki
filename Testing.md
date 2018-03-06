@@ -1,3 +1,14 @@
+# Test approach
+
+Several styles of testing have been used in JavaParser over the years,
+and although it is appreciated if you reuse existing tests and utilities,
+we're already pretty happy if you are writing tests at all.
+
+Most tests are written using JUnit.
+JUnit 4 and 5 are available.
+Some are written using JBehave, as described below.
+Choose what you like.
+
 ## Behavior Driven Development
 
 This project uses the [JBehave](http://jbehave.org/) library to facilitated automated testing.
