@@ -1,4 +1,4 @@
-# Test approach
+## Test approach
 
 Several styles of testing have been used in JavaParser over the years,
 and although it is appreciated if you reuse existing tests and utilities,
