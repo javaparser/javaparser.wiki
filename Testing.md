@@ -11,7 +11,7 @@ Choose what you like.
 
 ## Behavior Driven Development
 
-This project uses the [JBehave](http://jbehave.org/) library to facilitated automated testing.
+This project uses the [JBehave](http://jbehave.org/) library for Behaviour Driven Development (BDD).
 
 Rather than regular unit testing , it is felt that a specification style of testing is more appropriate e.g. `given` this class `expect` this outcome in the parser. 
 
