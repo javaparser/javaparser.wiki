@@ -133,3 +133,9 @@ since these are just placeholders for meaningless constructs, mostly stray semi-
 ## VariableDeclaratorId
 VariableDeclaratorId became a wrapper for a SimpleName when we moved array information around,
 so from now on we're using `SimpleName name` instead of `VariableDeclaratorId id`
+
+# Migration to 2.5.1
+
+The current team wasn't around for most of the older versions,
+so we depend on users to add their experience here.
+
