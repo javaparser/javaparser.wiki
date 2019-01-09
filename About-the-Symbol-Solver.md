@@ -17,7 +17,7 @@ MyClass<A, B> foo = ...
 foo.myMethodCall(a -> a.otherMethod());
 ```
 
-Suppose we need to solve the call "myMethodCall". What if we have several methods named "myMethodCall" in class MyClass? We would need to consider the type of the parameter. What is the time of the lambda `a -> a.otherMethod()` ? It depens on:
+Suppose we need to solve the call "myMethodCall". What if we have several methods named "myMethodCall" in class MyClass? We would need to consider the type of the parameter. What is the type of the lambda `a -> a.otherMethod()` ? It depends on:
 1. The type of `a`
 2. The return type of `otherMethod`
 3. The method being called (`myMethodCall`)
