@@ -1,6 +1,5 @@
 #### User Help
 * [[Home]]
-* [[Manual]]
 * [[Comments (Features)]]
 * [[Comments (Attribution)]]
 * [[Roadmap]]
