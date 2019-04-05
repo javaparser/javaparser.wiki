@@ -4,8 +4,7 @@ Several styles of testing have been used in JavaParser over the years,
 and although it is appreciated if you reuse existing tests and utilities,
 we're already pretty happy if you are writing tests at all.
 
-Most tests are written using JUnit.
-JUnit 4 and 5 are available.
+Most tests are written using JUnit 5.
 Some are written using JBehave, as described below.
 Choose what you like.
 
