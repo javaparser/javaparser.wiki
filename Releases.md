@@ -1,3 +1,5 @@
+(This is a note to self.)
+
 ## Tasks
 
 1. Update Copyright end year in all files
