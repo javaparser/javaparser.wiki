@@ -1,8 +1,5 @@
 #### User Help
 * [[Home]]
-* [[Comments (Features)]]
-* [[Comments (Attribution)]]
-* [[Roadmap]]
 * [[Migration Guide]]
 * [[FAQ]]
 
