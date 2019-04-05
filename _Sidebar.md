@@ -1,7 +1,6 @@
 #### User Help
 * [[Home]]
 * [[Migration Guide]]
-* [[FAQ]]
 
 #### 用户帮助
 * [[注释(特征)]]
