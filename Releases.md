@@ -38,5 +38,3 @@ On Bintray you can find a button to send the release to Maven Central.
 
 ### Something unclear?
 Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) in detail, because everything important is described in detail there.
-
-See extended [Sonatype Release](http://nicholaspaulsmith.com/maven-sonatype-release/) Guide
