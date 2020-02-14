@@ -4,6 +4,8 @@ Thanks for your support!
 
 # Users of 3.0.0 and upwards
 
+* [Drools](https://www.drools.org/)
+
 * [VoltProcTools](https://github.com/cfogelberg/vpt)
 
 * [Primitive.io](http://primitive.io/)
