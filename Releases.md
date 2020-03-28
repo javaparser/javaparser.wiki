@@ -10,15 +10,26 @@
 
 ## Maven Release Process
 
-This guide documents how to create a release of `javaparser` on [The Central Repository](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.google.code.javaparser%22).
+This guide documents how to create a release of `javaparser` on [The Central Repository](https://search.maven.org/search?q=g:com.github.javaparser) ([old coordinates](https://search.maven.org/search?q=g:com.google.code.javaparser)).
 
 ### Prerequisites
 1. You must be part of [the Javaparser bintray team](https://bintray.com/javaparser/JavaParser) 
-2. You must have done what the "set me up" button says on the team page. (Uploading, Deploying with Maven)
-3. You must be confirmed by [Sonatype](https://issues.sonatype.org/browse/OSSRH) via an application to upload artifacts to the appropriate coordinates. See the guidelines [here](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates). You can see an example application for this project under https://issues.sonatype.org/browse/OSSRH-5465. In our case we use always the following criteria: 
-  * Group Id: `com.github.javaparser`
-  * Project URL: `https://github.com/javaparser/javaparser`
-  * SCM url: `https://github.com/javaparser/javaparser.git`
+   - Click the link, login, then request access
+2. You must have done what the "set me up" button says on the team page 
+   - "Set Me Up" -> "Uploading" (visible only after logging in) -> "Deploying with Maven"
+     - Setup your copy of `~/.m2/settings.xml` with your username and bintray api key
+     - The `<distributionManagement>` section should already be in the main `pom.xml`
+3. You must be confirmed by [Sonatype](https://issues.sonatype.org/browse/OSSRH) via an application to upload artifacts to the appropriate coordinates. 
+   - See the guidelines [here](https://central.sonatype.org/pages/ossrh-guide.html). 
+   - You can see an example application for this project under https://issues.sonatype.org/browse/OSSRH-5465. 
+   - In our case we use always the following criteria (also found in the `<distributionManagement>` tag of `pom.xml`): 
+     * Group Id: `com.github.javaparser`
+     * Project URL: `https://github.com/javaparser/javaparser`
+     * SCM url: `https://github.com/javaparser/javaparser.git`
+4. You must have commit access to the JavaParser repo, in order to be able to push tags during the release cycle
+
+
+_Note: In the future (perhaps v4?) we may switch to using the group id `org.javaparser` per https://issues.sonatype.org/browse/OSSRH-13194_
 
 ### Stage a Release
 First you need to prepare a release before uploading any artifact:
