@@ -17,8 +17,8 @@
 * [[Coding Guidelines]]
 * [[Eclipse Project Setup Guide]]
 * [Code Style / Architecture](https://javaparser.org/code-style-architecture/)
-* [[Release Process]]
 * [[Build Process]]
+* [[Release Process]]
 
 ---
 
