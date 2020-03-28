@@ -5,9 +5,13 @@
 * [`JavaParser` vs `StaticJavaParser`](https://javaparser.org/the-quick-and-the-full-api-of-javaparser/)
 * [`ProjectRoot` vs `SourceRoot` (Analysing a Whole Project)](https://javaparser.org/setting-up-for-analysing-a-whole-project/)
 
+---
+
 #### 用户帮助
 * [[注释(特征)]]
 * [[注释(归属)]]
+
+--- 
 
 #### Contributor Help
 * [[Coding Guidelines]]
@@ -18,6 +22,8 @@
 #### Notes About the Project
 * [[Research using JavaParser]]
 * [[Projects using JavaParser]]
+
+--- 
 
 - Visit the [JavaParser blog](https://javaparser.org/blog.html)
 - Download the [JavaParserVisited book (free!)](https://leanpub.com/javaparservisited).
