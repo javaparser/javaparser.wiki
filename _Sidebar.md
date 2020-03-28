@@ -29,4 +29,6 @@
 
 Visit the [JavaParser blog](https://javaparser.org/blog.html)
 
-Download the [JavaParserVisited book (free!)](https://leanpub.com/javaparservisited).
+Download the [JavaParserVisited book (free!)](https://leanpub.com/JavaParserVisited).
+
+Join the chatroom on [Gitter](https://gitter.im/JavaParser/JavaParser)!
