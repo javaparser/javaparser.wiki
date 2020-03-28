@@ -33,20 +33,29 @@ This guide documents how to create a release of `javaparser` on [The Central Rep
 _Note: In the future (perhaps v4?) we may switch to using the group id `org.javaparser` per https://issues.sonatype.org/browse/OSSRH-13194_
 
 ### Stage a Release
-First you need to prepare a release before uploading any artifact:
+Before staging a release, you should be confident that the release will be in good working order. 
+  - This can be achieved by running the test suite using `mvn -e clean test`. 
+  - Alternatively, the test suite will run as part of the `release:prepare` phase.
+
+#### First you need to prepare a release before uploading any artifact:
 ```
-$ mvn release:clean
-$ mvn release:prepare
+$ mvn -e release:clean
+$ mvn -e release:prepare
 ```
 You will be asked how the release version should be named and what name should be used to create a new tag.
 
-Then stage the release:
+Optionally, you may use `mvn -e --batch-mode release:prepare` to use the default version numbers.
+
+**Note:** As part of the `release:prepare` phase, a new git tag will be created and pushed to the default remote repository. 
+
+#### Then stage the release:
 ```
 $ mvn release:perform
 ```
-Maven will checkout the tag you just prepared before. It will build and deploy the project to Bintray.
+- Maven will checkout the tag you just prepared before. 
+- It will build and deploy the project to Bintray.
 
 On Bintray you can find a button to send the release to Maven Central.
 
 ### Something unclear?
-Read the [Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) in detail, because everything important is described in detail there.
+Read the [Usage Guide](https://central.sonatype.org/pages/ossrh-guide.html) in detail, because everything important is described in detail there.
