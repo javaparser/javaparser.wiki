@@ -13,4 +13,4 @@
 ### Notes About the Project
 * [[Research using JavaParser]]
 * [[Projects using JavaParser]]
-* [[Releases]]
+* [[Release Process]]
