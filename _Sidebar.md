@@ -9,8 +9,8 @@
 #### Contributor Help
 * [[Coding Guidelines]]
 * [[Eclipse Project Setup Guide]]
+* [[Release Process]]
 
-### Notes About the Project
+#### Notes About the Project
 * [[Research using JavaParser]]
 * [[Projects using JavaParser]]
-* [[Release Process]]
