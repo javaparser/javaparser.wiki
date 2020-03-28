@@ -1,12 +1,1 @@
-fdsfasdffdsafa
-asfdsf
-fdsafadsf
-sdfdsa
-fdsa
-
-dsaf
-dsaf
-dsa
-fdsa
-f
-dsfsd
+This wiki page has been deprecated, in favour of the [JavaParser blog](https://javaparser.org/blog.html) and the [JavaParserVisited book (free!)](https://leanpub.com/javaparservisited).
