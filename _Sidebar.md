@@ -19,11 +19,14 @@
 * [[Release Process]]
 * [Code Style / Architecture](https://javaparser.org/code-style-architecture/)
 
+---
+
 #### Notes About the Project
 * [[Research using JavaParser]]
 * [[Projects using JavaParser]]
 
 --- 
 
-- Visit the [JavaParser blog](https://javaparser.org/blog.html)
-- Download the [JavaParserVisited book (free!)](https://leanpub.com/javaparservisited).
+Visit the [JavaParser blog](https://javaparser.org/blog.html)
+
+Download the [JavaParserVisited book (free!)](https://leanpub.com/javaparservisited).
