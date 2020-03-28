@@ -26,7 +26,8 @@ This guide documents how to create a release of `javaparser` on [The Central Rep
      * Group Id: `com.github.javaparser`
      * Project URL: `https://github.com/javaparser/javaparser`
      * SCM url: `https://github.com/javaparser/javaparser.git`
-4. You must have commit access to the JavaParser repo, in order to be able to push tags during the release cycle
+4. You must have commit access to the JavaParser repo
+   - This is in order to be able to push tags during the release cycle (specifically, during the `release:prepare` phase
 
 
 _Note: In the future (perhaps v4?) we may switch to using the group id `org.javaparser` per https://issues.sonatype.org/browse/OSSRH-13194_
