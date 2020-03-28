@@ -3,10 +3,19 @@
 ## Tasks
 
 1. Update Copyright end year in all files
-2. Make a list of changes - check the milestone in github
-2. Release jar to Maven Central (See Below)
-3. Update `readme.md` with new current version number
-4. Push new JavaDoc to gh-pages branch
+2. Update the "next release" milestone to the version about to be pushed out
+3. Update `changelog.md` to ensure that all changes are referenced
+   - check the "next release" milestone in github issues
+   - highlight any breaking changes
+   - update the "issues resolved" link 
+4. Create a new "next release" milestone
+5. Update code snippets (maven configs) in `readme.md` with new current version number
+6. Release jar to Maven Central (See Below)
+7. Push new JavaDoc to gh-pages branch _(NOTE: is this done any more?)_
+8. Announce new version to the world!
+   - Gitter
+   - Twitter
+   - Anywhere else!
 
 ## Maven Release Process
 
