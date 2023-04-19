@@ -19,7 +19,6 @@
 * [Setting Java 8, 9, 10, etc](https://javaparser.org/setting-java-8-9-10-etc/)
 * [Analysing an entire project in one go](https://javaparser.org/setting-up-for-analysing-a-whole-project/)
 * [Pragmatic Versioning](https://javaparser.org/pragmatic-versioning/)
-* [Code Style/Architecture](https://javaparser.org/code-style-architecture/)
 * [Testing JavaParser Code](https://javaparser.org/testing-javaparser-code/)
 * [Functional Tree Traversal](https://javaparser.org/functional-tree-traversal/)
 
