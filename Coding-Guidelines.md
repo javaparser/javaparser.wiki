@@ -10,8 +10,7 @@
 Newly added files must contain the correct Copyright and License header comment:
 ```
 /*
- * Copyright (C) 2007-2010 Júlio Vilmar Gesser.
- * Copyright (C) 2011, 2013-2019 The JavaParser Team.
+ * Copyright (C) 2011, 2013-2023 The JavaParser Team.
  *
  * This file is part of JavaParser.
  * 
@@ -55,8 +54,7 @@ In 'Settings > Editor > General':
 
 Go to 'Settings > Editor > Copyright > Copyright Profiles'. Click the '+' button to add a 'JavaParser' profile with the following text:
 ```
-Copyright (C) 2007-2010 Júlio Vilmar Gesser.
-Copyright (C) 2011, 2013-2019 The JavaParser Team.
+Copyright (C) 2011, 2013-2023 The JavaParser Team.
 
 This file is part of JavaParser.
  
@@ -97,8 +95,7 @@ Go to 'Window > Preferences > Java > Code Style > Code Templates ', expands Code
 
 ```
 /*
- * Copyright (C) 2007-2010 Júlio Vilmar Gesser.
- * Copyright (C) 2011, 2013-2019 The JavaParser Team.
+ * Copyright (C) 2011, 2013-2023 The JavaParser Team.
  *
  * This file is part of JavaParser.
  * 
