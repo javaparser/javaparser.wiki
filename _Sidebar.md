@@ -1,6 +1,7 @@
 #### User Help
 * [[Home]]
 * [Migration Guide (2.5.1 to 3.0.0)](https://javaparser.org/2-5-1-to-3-0-0-migration-guide/)
+* [Migration Guide (3.25.10 to 3.26.0)](https://github.com/javaparser/javaparser/wiki/Migration-Guide-3.25.10-to-3.26.0)
 * [Inspecting an AST](https://javaparser.org/inspecting-an-ast/)
 * [`JavaParser` vs `StaticJavaParser`](https://javaparser.org/the-quick-and-the-full-api-of-javaparser/)
 * [`Pro* jectRoot` vs `SourceRoot` (Analysing a Whole Project)](https://javaparser.org/setting-up-for-analysing-a-whole-project/)
