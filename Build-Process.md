@@ -1,5 +1,7 @@
 Loosely based on https://javaparser.org/code-generation-and-maven-in-javaparser/
 
+See https://github.com/javaparser/javaparser/wiki/A-Detailed-Guide-to-Adding-New-Nodes-and-Fields for a detailed walkthrough to adding new nodes and fields.
+
 JavaParser uses JavaParser to build parts of JavaParser! ;)
 
 _**Each of the stages is as follows:**_
