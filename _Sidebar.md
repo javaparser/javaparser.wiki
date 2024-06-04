@@ -37,6 +37,7 @@
 * [Code Style / Architecture](https://javaparser.org/code-style-architecture/)
 * [[Build Process]]
 * [[Release Process]]
+* [[A Detailed Guide to Adding New Nodes and Fields]]
 
 ---
 
