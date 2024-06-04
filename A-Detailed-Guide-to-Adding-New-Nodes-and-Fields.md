@@ -1,4 +1,4 @@
-# A detailed guide to adding new nodes
+# A Detailed Guide to Adding New Nodes
 An example of this can be found at https://github.com/javaparser/javaparser/pull/4432 where the commits starting at `Add RecordPatternExpr outline` show the results of the steps described below. The `Rename X` steps prior to that are there because this PR was part of changing the name of the existing `PatternExpr` node, but won't be relevant for adding any new nodes.
 
 ## Step 1: Add the node outline
@@ -73,7 +73,7 @@ For adding the validators themselves, add a negative validator to `javaparser-co
 ## Step 15: Final checks before PR
 As a last verification step, run `./mvnw clean test` again, along with `./mvnw checkstyle:check`. If both of these run successfully, then the change is ready for review!
 
-# A guide to adding fields to existing nodes
+# A Guide to Adding Fields to Existing Nodes
 The process for this is mostly the same as above, except for simplifying some steps.
 
 ## Step 1: Add field to the node
