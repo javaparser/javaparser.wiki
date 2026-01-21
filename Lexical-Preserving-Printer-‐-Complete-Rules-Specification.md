@@ -237,3 +237,178 @@ When all differences have been applied but whitespace or comments remain in the 
 ### L7: Detect Unsynchronized Elements
 When all differences have been applied but a significant element (not space, not comment) remains in the original list without being processed, an exception is thrown. This situation indicates critical desynchronization between calculated differences and the original list, requiring investigation.
 
+# Simplified mental model
+
+Below is a simplified mental model of the algorithm—designed to be remembered, explained, and reasoned about without keeping all 58 rules in your head.
+
+A Simplified Mental Model of Difference.apply()
+
+## 1. What the Algorithm Really Does
+
+At its core, Difference.apply() is a two-stream reconciliation engine:
+
+Stream A: the original lexical stream (tokens + comments + whitespace)
+
+Stream B: the diff stream (Added / Removed / Kept elements, mostly AST-driven)
+
+The algorithm walks both streams left to right, trying to keep them aligned while applying structural changes without breaking formatting.
+
+Think of it as a zipper that tries to keep two slightly mismatched sides closing smoothly.
+
+## 2. The Three Fundamental Questions (in order)
+
+For each diff element, the algorithm always answers these questions:
+
+What kind of change is this?
+→ Removed, Kept, or Added
+
+What am I currently facing in the original stream?
+→ AST child, token, whitespace, comment, newline
+
+Do these two things represent the same logical code entity?
+→ If yes: consume both
+→ If no: skip, adapt, or clean up until they align
+
+Everything else is detail.
+
+## 3. Core Strategy per Change Type
+🟥 REMOVED — “Erase, but don’t leave scars”
+
+Mental rule:
+
+When removing something, also remove what visually belongs to it.
+
+Key ideas:
+
+Remove associated comments
+
+Remove indentation if a whole line disappears
+
+Collapse double whitespace
+
+Ignore harmless whitespace mismatches
+
+Fall back to “remove anyway” for known AST/token asymmetries
+
+Intuition:
+Removing code must not leave:
+
+dangling comments
+
+empty indented lines
+
+broken alignment
+
+🟩 KEPT — “Preserve meaning, tolerate noise”
+
+Mental rule:
+
+If it’s semantically the same, keep it—even if it’s lexically messy.
+
+Key ideas:
+
+Skip whitespace and comments freely
+
+Treat AST nodes as richer than tokens
+
+Accept that:
+
+List<String> ≠ < String >
+
+java.lang.Object ≠ java . lang . Object
+
+Newlines are matched by category, not exact token
+
+Intuition:
+Formatting differences are not semantic differences.
+
+🟦 ADDED — “Insert as if a human wrote it”
+
+Mental rule:
+
+New code must look like it belongs.
+
+Key ideas:
+
+Indentation is contextual, not absolute
+
+Newline handling depends on:
+
+braces
+
+comments
+
+upcoming unindents
+
+Avoid:
+
+empty lines by accident
+
+misaligned blocks
+
+Trust block structure more than raw tokens
+
+Intuition:
+Additions should feel hand-written, not mechanically pasted.
+
+## 4. Indentation: The Hidden State Machine
+
+Indentation is not applied immediately.
+It is accumulated as state and resolved:
+
+On newline insertion
+
+On block open {
+
+On block close }
+
+On full-line removal
+
+Indentation is a side effect of structure, not a first-class element.
+
+## 5. Skipping Is Not a Bug — It’s the Feature
+
+A large part of the algorithm is strategic skipping:
+
+Skip original whitespace → keep alignment
+
+Skip diff whitespace → preserve formatting
+
+Skip separators → tolerate redundancy
+
+Skip tokens when AST node covers more ground
+
+Mental shift:
+
+Skipping means “this difference is irrelevant at this level”, not “this is ignored”.
+
+## 6. Leftovers = Safety Net
+
+When one stream ends before the other:
+
+Whitespace & comments → harmless → keep
+
+Structural elements → dangerous → crash fast
+
+This ensures:
+
+No silent corruption
+
+Bugs surface early during development
+
+## 7. One-Sentence Summary
+
+Difference.apply() walks two imperfect representations of code in lockstep, applying structural intent from the AST while preserving the original text’s formatting, using aggressive skipping, contextual indentation, and defensive fallbacks to ensure the result still looks like human-written code.
+
+## 8. If You Remember Only 5 Rules
+
+Always reconcile diff against original, never blindly apply.
+
+AST structure beats token precision.
+
+Whitespace is flexible; structure is not.
+
+Indentation is contextual and delayed.
+
+Unexpected structural leftovers are fatal.
+
