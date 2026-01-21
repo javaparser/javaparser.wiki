@@ -22,6 +22,7 @@
 * [Pragmatic Versioning](https://javaparser.org/pragmatic-versioning/)
 * [Testing JavaParser Code](https://javaparser.org/testing-javaparser-code/)
 * [Functional Tree Traversal](https://javaparser.org/functional-tree-traversal/)
+* [Lexical Preserving Printer ‐ Complete Rules Specification](https://github.com/javaparser/javaparser/wiki/Lexical-Preserving-Printer-%E2%80%90-Complete-Rules-Specification)
 
 ---
 
