@@ -1,12 +1,28 @@
-# Difference.apply() - Rules Catalog
+# Executive Summary
 
-This document catalogs all 58 rules implemented in the `Difference.apply()` method of the Lexical Preserving Printer. These rules govern how AST modifications are translated into text changes while preserving original formatting.
+This document provides an exhaustive breakdown of the 58 decision rules implemented in Difference.apply(), the core engine responsible for synchronizing an original token/AST stream with a computed diff while preserving formatting, comments, and structural correctness.
 
-## Table of Contents
-- [REMOVED Rules (22)](#removed-rules)
-- [KEPT Rules (21)](#kept-rules)
-- [ADDED Rules (13)](#added-rules)
-- [LEFTOVER Rules (7)](#leftover-rules)
+The rules are organized into four categories:
+
+Removed (22 rules): Handle deletion of AST nodes and tokens, with extensive logic for safely removing associated comments, managing indentation, collapsing redundant whitespace, and addressing known edge cases caused by AST–token asymmetries.
+
+Kept (21 rules): Ensure correct alignment between original elements and diff elements when content is preserved, accounting for variations in whitespace, comments, generic types, fully qualified names, arrays, and platform-dependent newlines.
+
+Added (13 rules): Govern insertion of new elements, dynamically computing indentation and newline behavior based on context (previous tokens, braces, comments, and unindent directives) to maintain readable and structurally correct code.
+
+Leftover (7 rules): Resolve remaining diff or original elements after main processing, preserving harmless whitespace/comments while failing fast on unexpected structural desynchronization.
+
+Overall, Difference.apply() operates as a stateful reconciliation engine between AST-level intent and token-level reality. Its complexity stems from:
+
+* Asymmetric representations (AST nodes vs. tokens)
+
+* Context-sensitive indentation management
+
+* Comment preservation and association
+
+* Robust handling of edge cases documented in production issues
+
+The result is a highly defensive, precision-driven system designed to apply code transformations without degrading formatting or semantic structure, even in the presence of ambiguous or imperfect diffs.
 
 ---
 
